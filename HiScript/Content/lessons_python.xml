@@ -1,0 +1,913 @@
+﻿        <?xml version="1.0" encoding="utf-8"?>
+        <Language id="python" name="Python" icon="Py" color="#FFD43B">
+                <Chapter id="python_ch_00_intro" title="Введение" icon="🚀" xpReward="100">
+                <Lesson id="python_00_00_hello" title="Привет, мир!">
+            <Theory><![CDATA[# Привет, мир!
+
+Добро пожаловать в урок «Привет, мир!» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+            <YouTubeVideo id="rfscVS0vtbw" title="Введение в программирование"/>
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_00_01_syntax" title="Базовый синтаксис">
+            <Theory><![CDATA[# Базовый синтаксис
+
+Добро пожаловать в урок «Базовый синтаксис» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+            <YouTubeVideo id="kqtD5dpn9C8" title="Основы синтаксиса"/>
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_00_02_comments" title="Комментарии и стиль">
+            <Theory><![CDATA[# Комментарии и стиль
+
+Добро пожаловать в урок «Комментарии и стиль» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+            <YouTubeVideo id="8jLOx1hD3_o" title="Чистый код"/>
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        </Chapter>
+        <Chapter id="python_ch_01_variables" title="Переменные и типы" icon="📦" xpReward="100">
+                <Lesson id="python_01_00_var_types" title="Типы данных">
+            <Theory><![CDATA[# Типы данных
+
+Добро пожаловать в урок «Типы данных» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_01_01_operators" title="Операторы">
+            <Theory><![CDATA[# Операторы
+
+Добро пожаловать в урок «Операторы» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_01_02_input" title="Ввод и вывод">
+            <Theory><![CDATA[# Ввод и вывод
+
+Добро пожаловать в урок «Ввод и вывод» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        </Chapter>
+        <Chapter id="python_ch_02_control" title="Управление потоком" icon="🔀" xpReward="100">
+                <Lesson id="python_02_00_if_else" title="Условные операторы">
+            <Theory><![CDATA[# Условные операторы
+
+Добро пожаловать в урок «Условные операторы» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_02_01_loops" title="Циклы">
+            <Theory><![CDATA[# Циклы
+
+Добро пожаловать в урок «Циклы» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_02_02_switch" title="Множественный выбор">
+            <Theory><![CDATA[# Множественный выбор
+
+Добро пожаловать в урок «Множественный выбор» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        </Chapter>
+        <Chapter id="python_ch_03_functions" title="Функции" icon="🛠" xpReward="100">
+                <Lesson id="python_03_00_func_basics" title="Объявление функций">
+            <Theory><![CDATA[# Объявление функций
+
+Добро пожаловать в урок «Объявление функций» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_03_01_params" title="Параметры и возврат">
+            <Theory><![CDATA[# Параметры и возврат
+
+Добро пожаловать в урок «Параметры и возврат» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_03_02_scope" title="Область видимости">
+            <Theory><![CDATA[# Область видимости
+
+Добро пожаловать в урок «Область видимости» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        </Chapter>
+        <Chapter id="python_ch_04_data" title="Структуры данных" icon="🗂" xpReward="100">
+                <Lesson id="python_04_00_arrays" title="Массивы">
+            <Theory><![CDATA[# Массивы
+
+Добро пожаловать в урок «Массивы» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_04_01_strings" title="Строки">
+            <Theory><![CDATA[# Строки
+
+Добро пожаловать в урок «Строки» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        <Lesson id="python_04_02_collections" title="Коллекции">
+            <Theory><![CDATA[# Коллекции
+
+Добро пожаловать в урок «Коллекции» по языку Python.
+
+В этом уроке вы:
+• познакомитесь с ключевыми идеями;
+• увидите рабочий пример кода;
+• выполните практическое задание.
+
+Пример кода:
+# файл: example.python
+print("Hello, Hi Script!")]]></Theory>
+
+            <Quiz xpReward="50" timeLimit="120">
+                    <Question type="multiple_choice">
+                    <Text>Что напечатает программа?
+print(&quot;Hello, Hi Script!&quot;)</Text>
+                    <Options>
+                        <Option correct="true">Hello, Hi Script!</Option>
+        <Option correct="false">Привет, мир!</Option>
+        <Option correct="false">Ошибка компиляции</Option>
+        <Option correct="false">Ничего</Option>
+                    </Options>
+                    <Explanation>Это стандартный вывод текста на консоль.</Explanation>
+                </Question>
+            <Question type="true_false">
+            <Text>В Python комментарий начинается с символа «#».</Text>
+            <Options>
+                <Option correct="true">Верно</Option>
+<Option correct="false">Неверно</Option>
+            </Options>
+            <Explanation>В Python строчный комментарий — «#».</Explanation>
+        </Question>
+            <Question type="multiple_choice">
+            <Text>Что такое переменная?</Text>
+            <Options>
+                <Option correct="true">Именованная ячейка памяти со значением</Option>
+<Option correct="false">Тип данных</Option>
+<Option correct="false">Функция</Option>
+<Option correct="false">Файл с кодом</Option>
+            </Options>
+            <Explanation>Переменная хранит значение под именем.</Explanation>
+        </Question>
+</Quiz>
+            <Practice xpReward="60" timeLimit="600">
+            <Title>Hello, Hi Script!</Title>
+            <Description>Напишите программу, которая выводит текст «Hello, Hi Script!». Используйте стандартный вывод языка Python.</Description>
+            <StarterCode># TODO: напишите код здесь
+</StarterCode>
+            <ExpectedOutput>Hello, Hi Script!</ExpectedOutput>
+            <Solution>print(&quot;Hello, Hi Script!&quot;): напишите код здесь
+</Solution>
+            <Hints>
+                <Hint>Используйте стандартный print/println вашего языка.</Hint>
+                <Hint>Точно укажите текст «Hello, Hi Script!» — без точки в конце.</Hint>
+                <Hint>print(&quot;Hello, Hi Script!&quot;)</Hint>
+            </Hints>
+        </Practice>
+        </Lesson>
+        </Chapter>
+        </Language>

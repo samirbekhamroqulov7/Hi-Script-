@@ -1,0 +1,330 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <ProjectGuid>{A41C9F4D-7C9F-4B8F-9C0F-2C5E8B1D2F00}</ProjectGuid>
+    <RootNamespace>HiScript</RootNamespace>
+    <Keyword>ManagedCProj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ApplicationType>Windows</ApplicationType>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CLRSupport>true</CLRSupport>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalOptions>/utf-8 /Zc:twoPhase- /FS %(AdditionalOptions)</AdditionalOptions>
+      <MinimalRebuild>false</MinimalRebuild>
+      <PreprocessorDefinitions>UNICODE;_UNICODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <DisableSpecificWarnings>4793;4564</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <EntryPointSymbol>main</EntryPointSymbol>
+    </Link>
+    <PostBuildEvent>
+      <Command>if not exist "$(OutDir)Content" mkdir "$(OutDir)Content"
+xcopy /Y /E /I /Q "$(ProjectDir)Content" "$(OutDir)Content"
+if not exist "$(OutDir)Localization" mkdir "$(OutDir)Localization"
+xcopy /Y /E /I /Q "$(ProjectDir)Localization" "$(OutDir)Localization"</Command>
+      <Message>Copying Content and Localization to output directory</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32' or '$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32' or '$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Controls\AchievementToast.cpp" />
+    <ClCompile Include="Controls\AvatarSelector.cpp" />
+    <ClCompile Include="Controls\CodeEditor.cpp" />
+    <ClCompile Include="Controls\MatrixBackground.cpp" />
+    <ClCompile Include="Controls\NeonButton.cpp" />
+    <ClCompile Include="Controls\NeonProgressBar.cpp" />
+    <ClCompile Include="Controls\XPBar.cpp" />
+    <ClCompile Include="Data\ContentLoader.cpp" />
+    <ClCompile Include="Data\DatabaseManager.cpp" />
+    <ClCompile Include="Data\LeaderboardManager.cpp" />
+    <ClCompile Include="Data\PlayerProgress.cpp" />
+    <ClCompile Include="Localization\LocalizationManager.cpp" />
+    <ClCompile Include="Models\Achievement.cpp" />
+    <ClCompile Include="Models\Chapter.cpp" />
+    <ClCompile Include="Models\Language.cpp" />
+    <ClCompile Include="Models\LeaderboardEntry.cpp" />
+    <ClCompile Include="Models\Lesson.cpp" />
+    <ClCompile Include="Models\Player.cpp" />
+    <ClCompile Include="Models\PracticeTask.cpp" />
+    <ClCompile Include="Models\Quiz.cpp" />
+    <ClCompile Include="MyForm.cpp" />
+    <ClCompile Include="Services\CodeValidator.cpp" />
+    <ClCompile Include="Services\SoundService.cpp" />
+    <ClCompile Include="Services\TimerService.cpp" />
+    <ClCompile Include="Services\YouTubeService.cpp" />
+    <ClCompile Include="Theme.cpp" />
+    <ClCompile Include="Util\JsonReader.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Controls\AchievementToast.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Controls\AvatarSelector.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Controls\CodeEditor.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Controls\MatrixBackground.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Controls\NeonButton.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Controls\NeonProgressBar.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Controls\XPBar.h">
+      <SubType>Component</SubType>
+    </ClInclude>
+    <ClInclude Include="Data\ContentLoader.h" />
+    <ClInclude Include="Data\DatabaseManager.h" />
+    <ClInclude Include="Data\LeaderboardManager.h" />
+    <ClInclude Include="Data\PlayerProgress.h" />
+    <ClInclude Include="Forms\AchievementsForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\ChapterMapForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\LanguageSelectForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\LeaderboardForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\LessonForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\MainMenuForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\PracticeForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\ProfileForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\QuizForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\ResultsForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\SettingsForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\SplashForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Forms\VideoForm.h">
+      <SubType>Form</SubType>
+    </ClInclude>
+    <ClInclude Include="Localization\LocalizationManager.h" />
+    <ClInclude Include="Models\Achievement.h" />
+    <ClInclude Include="Models\Chapter.h" />
+    <ClInclude Include="Models\Language.h" />
+    <ClInclude Include="Models\LeaderboardEntry.h" />
+    <ClInclude Include="Models\Lesson.h" />
+    <ClInclude Include="Models\Player.h" />
+    <ClInclude Include="Models\PracticeTask.h" />
+    <ClInclude Include="Models\Quiz.h" />
+    <ClInclude Include="MyForm.h">
+      <FileType>CppForm</FileType>
+    </ClInclude>
+    <ClInclude Include="Services\CodeValidator.h" />
+    <ClInclude Include="Services\SoundService.h" />
+    <ClInclude Include="Services\TimerService.h" />
+    <ClInclude Include="Services\YouTubeService.h" />
+    <ClInclude Include="Theme.h" />
+    <ClInclude Include="Util\JsonReader.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Content\achievements.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_cpp.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_python.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_java.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_javascript.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_typescript.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_swift.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_kotlin.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_flutter.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_go.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="Content\lessons_php.xml">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\AchievementsForm.resx">
+      <DependentUpon>AchievementsForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ChapterMapForm.resx">
+      <DependentUpon>ChapterMapForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LanguageSelectForm.resx">
+      <DependentUpon>LanguageSelectForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LeaderboardForm.resx">
+      <DependentUpon>LeaderboardForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LessonForm.resx">
+      <DependentUpon>LessonForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MainMenuForm.resx">
+      <DependentUpon>MainMenuForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PracticeForm.resx">
+      <DependentUpon>PracticeForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProfileForm.resx">
+      <DependentUpon>ProfileForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\QuizForm.resx">
+      <DependentUpon>QuizForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ResultsForm.resx">
+      <DependentUpon>ResultsForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SettingsForm.resx">
+      <DependentUpon>SettingsForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SplashForm.resx">
+      <DependentUpon>SplashForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\VideoForm.resx">
+      <DependentUpon>VideoForm.h</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,17 @@
+﻿{
+  "achievements_title": "Conquistas",
+  "button_back": "Voltar",
+  "button_continue": "Continuar",
+  "leaderboard_title": "Rankings",
+  "menu_achievements": "Conquistas",
+  "menu_exit": "Sair",
+  "menu_leaderboards": "Ranking",
+  "menu_play": "Jogar",
+  "menu_settings": "Configurações",
+  "menu_title": "Menu principal",
+  "results_title": "Resultados",
+  "settings_language": "Idioma da interface",
+  "settings_title": "Configurações",
+  "splash_loading": "Carregando…",
+  "splash_subtitle": "Jogo educativo de programação"
+}

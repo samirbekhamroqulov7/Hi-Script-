@@ -1,0 +1,17 @@
+﻿{
+  "achievements_title": "Erfolge",
+  "button_back": "Zurück",
+  "button_continue": "Weiter",
+  "leaderboard_title": "Bestenlisten",
+  "menu_achievements": "Erfolge",
+  "menu_exit": "Beenden",
+  "menu_leaderboards": "Bestenliste",
+  "menu_play": "Spielen",
+  "menu_settings": "Einstellungen",
+  "menu_title": "Hauptmenü",
+  "results_title": "Ergebnisse",
+  "settings_language": "Sprache der Benutzeroberfläche",
+  "settings_title": "Einstellungen",
+  "splash_loading": "Wird geladen…",
+  "splash_subtitle": "Lernspiel für Programmierung"
+}
