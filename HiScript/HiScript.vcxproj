@@ -142,19 +142,6 @@ xcopy /Y /E /I /Q "$(ProjectDir)Localization" "$(OutDir)Localization"</Command>
     <ClCompile Include="Data\DatabaseManager.cpp" />
     <ClCompile Include="Data\LeaderboardManager.cpp" />
     <ClCompile Include="Data\PlayerProgress.cpp" />
-    <ClCompile Include="Forms\AchievementsForm.cpp" />
-    <ClCompile Include="Forms\ChapterMapForm.cpp" />
-    <ClCompile Include="Forms\LanguageSelectForm.cpp" />
-    <ClCompile Include="Forms\LeaderboardForm.cpp" />
-    <ClCompile Include="Forms\LessonForm.cpp" />
-    <ClCompile Include="Forms\MainMenuForm.cpp" />
-    <ClCompile Include="Forms\PracticeForm.cpp" />
-    <ClCompile Include="Forms\ProfileForm.cpp" />
-    <ClCompile Include="Forms\QuizForm.cpp" />
-    <ClCompile Include="Forms\ResultsForm.cpp" />
-    <ClCompile Include="Forms\SettingsForm.cpp" />
-    <ClCompile Include="Forms\SplashForm.cpp" />
-    <ClCompile Include="Forms\VideoForm.cpp" />
     <ClCompile Include="Localization\LocalizationManager.cpp" />
     <ClCompile Include="Models\Achievement.cpp" />
     <ClCompile Include="Models\Chapter.cpp" />
@@ -246,6 +233,47 @@ xcopy /Y /E /I /Q "$(ProjectDir)Localization" "$(OutDir)Localization"</Command>
     <None Include="Content\lessons_php.xml">
       <DeploymentContent>true</DeploymentContent>
     </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Forms\AchievementsForm.resx">
+      <DependentUpon>AchievementsForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ChapterMapForm.resx">
+      <DependentUpon>ChapterMapForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LanguageSelectForm.resx">
+      <DependentUpon>LanguageSelectForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LeaderboardForm.resx">
+      <DependentUpon>LeaderboardForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LessonForm.resx">
+      <DependentUpon>LessonForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MainMenuForm.resx">
+      <DependentUpon>MainMenuForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PracticeForm.resx">
+      <DependentUpon>PracticeForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProfileForm.resx">
+      <DependentUpon>ProfileForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\QuizForm.resx">
+      <DependentUpon>QuizForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ResultsForm.resx">
+      <DependentUpon>ResultsForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SettingsForm.resx">
+      <DependentUpon>SettingsForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SplashForm.resx">
+      <DependentUpon>SplashForm.h</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\VideoForm.resx">
+      <DependentUpon>VideoForm.h</DependentUpon>
+    </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
     <None Include="app.config" />
