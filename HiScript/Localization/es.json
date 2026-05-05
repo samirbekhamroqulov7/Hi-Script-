@@ -1,0 +1,20 @@
+﻿{
+  "achievements_title": "Logros",
+  "button_back": "Atrás",
+  "button_continue": "Continuar",
+  "leaderboard_title": "Clasificaciones",
+  "level_10_title": "Gurú del código",
+  "level_1_title": "Novato",
+  "level_5_title": "Desarrollador",
+  "menu_achievements": "Logros",
+  "menu_exit": "Salir",
+  "menu_leaderboards": "Tablas",
+  "menu_play": "Jugar",
+  "menu_settings": "Ajustes",
+  "menu_title": "Menú principal",
+  "results_title": "Resultados",
+  "settings_language": "Idioma de la interfaz",
+  "settings_title": "Ajustes",
+  "splash_loading": "Cargando…",
+  "splash_subtitle": "Juego educativo de programación"
+}
