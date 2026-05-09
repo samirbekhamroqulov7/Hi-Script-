@@ -1,186 +1,118 @@
-﻿#pragma once
+#pragma once
 // =============================================================
-// Hi Script! — заставка с матричным дождём + прогресс загрузки.
-// Совместима с WinForms-дизайнером Visual Studio 2022.
+// HRM Clone — SplashForm (экран-заставка)
 // Разработчик: Hamroqulov Samirbek
 // =============================================================
 
-#include "../Controls/MatrixBackground.h"
-#include "../Controls/NeonProgressBar.h"
+using namespace System;
+using namespace System::Drawing;
+using namespace System::Drawing::Drawing2D;
+using namespace System::Windows::Forms;
+
 #include "../Theme.h"
-#include "../Localization/LocalizationManager.h"
-#include "ProfileForm.h"
 
 namespace HiScript {
 
-    using namespace System;
-    using namespace System::ComponentModel;
-    using namespace System::Collections;
-    using namespace System::Windows::Forms;
-    using namespace System::Data;
-    using namespace System::Drawing;
-    using namespace System::Drawing::Drawing2D;
-    using namespace System::Drawing::Text;
+    ref class LevelSelectForm;   // forward
 
-    /// <summary>
-    /// Сводка для SplashForm
-    /// </summary>
-    public ref class SplashForm : public System::Windows::Forms::Form
-    {
+    public ref class SplashForm : public Form {
     public:
-        SplashForm(void)
-        {
-            InitializeComponent();
-            _progress = 0;
-            BackColor = Theme::Background;
-            DoubleBuffered = true;
-            SetStyle(ControlStyles::AllPaintingInWmPaint |
-                     ControlStyles::UserPaint |
-                     ControlStyles::OptimizedDoubleBuffer, true);
-            LocalizationManager::ApplyTo(this);
-        }
+        SplashForm() { InitializeComponent(); }
 
     protected:
-        /// <summary>
-        /// Освободить все используемые ресурсы.
-        /// </summary>
-        ~SplashForm()
-        {
-            if (components)
-            {
-                delete components;
-            }
-        }
-
-        virtual void OnPaint(PaintEventArgs^ e) override
-        {
-            Form::OnPaint(e);
-            Graphics^ g = e->Graphics;
-            g->TextRenderingHint = TextRenderingHint::AntiAliasGridFit;
-
-            // Логотип с неоновым свечением
-            System::Drawing::Font^ logoFont = gcnew System::Drawing::Font(L"Segoe UI", 56, FontStyle::Bold);
-            SolidBrush^ logoBrush = gcnew SolidBrush(Theme::AccentPrimary);
-            StringFormat^ sf = gcnew StringFormat();
-            sf->Alignment = StringAlignment::Center;
-            sf->LineAlignment = StringAlignment::Center;
-            System::Drawing::Rectangle title(0, 80, Width, 90);
-            for (int i = 6; i >= 1; i--) {
-                int alpha = 30 - i * 3;
-                if (alpha < 0) alpha = 0;
-                SolidBrush^ glow = gcnew SolidBrush(Color::FromArgb(alpha, 0, 255, 178));
-                for (int dx = -i; dx <= i; dx += i) {
-                    for (int dy = -i; dy <= i; dy += i) {
-                        System::Drawing::Rectangle r(title.X + dx, title.Y + dy, title.Width, title.Height);
-                        g->DrawString(Theme::AppName, logoFont, glow, r, sf);
-                    }
-                }
-                delete glow;
-            }
-            g->DrawString(Theme::AppName, logoFont, logoBrush, title, sf);
-            delete logoFont;
-            delete logoBrush;
-
-            System::Drawing::Font^ subFont = gcnew System::Drawing::Font(L"Segoe UI", 12);
-            SolidBrush^ subBrush = gcnew SolidBrush(Theme::TextPrimary);
-            System::Drawing::Rectangle sub(0, 180, Width, 24);
-            g->DrawString(LocalizationManager::T("splash_subtitle"), subFont, subBrush, sub, sf);
-
-            System::Drawing::Font^ devFont = gcnew System::Drawing::Font(L"Cascadia Code", 9);
-            SolidBrush^ devBrush = gcnew SolidBrush(Theme::TextSecondary);
-            System::Drawing::Rectangle dev(0, 210, Width, 18);
-            g->DrawString("by " + Theme::Developer + " — v" + Theme::AppVersion, devFont, devBrush, dev, sf);
-
-            System::Drawing::Rectangle hint(0, Height - 40, Width, 24);
-            g->DrawString(LocalizationManager::T("splash_loading"), subFont, devBrush, hint, sf);
-
-            delete subFont;
-            delete subBrush;
-            delete devFont;
-            delete devBrush;
-        }
+        ~SplashForm() { if (components) delete components; }
 
     private:
-        /// <summary>
-        /// Обязательная переменная конструктора (требование дизайнера).
-        /// </summary>
         System::ComponentModel::IContainer^ components;
+        Timer^   glowTimer;
+        float    glowPhase;
+        Button^  btnPlay;
+        Label^   lblTitle;
+        Label^   lblSubtitle;
+        Label^   lblAuthor;
 
-        // Объявления членов формы (видны дизайнеру).
-        HiScript::MatrixBackground^ _bg;
-        HiScript::NeonProgressBar^  _bar;
-        System::Windows::Forms::Timer^ _loadTimer;
-        int _progress;
-
-#pragma region Windows Form Designer generated code
-        /// <summary>
-        /// Требуемый метод для поддержки конструктора — не изменяйте
-        /// содержимое данного метода с помощью редактора кода.
-        /// </summary>
-        void InitializeComponent(void)
-        {
-            this->components = (gcnew System::ComponentModel::Container());
-            this->_bg = (gcnew HiScript::MatrixBackground());
-            this->_bar = (gcnew HiScript::NeonProgressBar());
-            this->_loadTimer = (gcnew System::Windows::Forms::Timer(this->components));
+        void InitializeComponent() {
+            components = gcnew System::ComponentModel::Container();
             this->SuspendLayout();
-            //
-            // _bg
-            //
-            this->_bg->Dock = System::Windows::Forms::DockStyle::Fill;
-            this->_bg->Location = System::Drawing::Point(0, 0);
-            this->_bg->Name = L"_bg";
-            this->_bg->Size = System::Drawing::Size(720, 460);
-            this->_bg->TabIndex = 0;
-            //
-            // _bar
-            //
-            this->_bar->Anchor = System::Windows::Forms::AnchorStyles::Bottom;
-            this->_bar->GlowColor = System::Drawing::Color::FromArgb(0, 255, 178);
-            this->_bar->Location = System::Drawing::Point(90, 380);
-            this->_bar->Maximum = 100;
-            this->_bar->Name = L"_bar";
-            this->_bar->Size = System::Drawing::Size(540, 28);
-            this->_bar->TabIndex = 1;
-            this->_bar->Value = 0;
-            //
-            // _loadTimer
-            //
-            this->_loadTimer->Interval = 32;
-            this->_loadTimer->Enabled = true;
-            this->_loadTimer->Tick += gcnew System::EventHandler(this, &SplashForm::OnLoadTick);
-            //
-            // SplashForm
-            //
-            this->AutoScaleDimensions = System::Drawing::SizeF(7, 15);
-            this->AutoScaleMode = System::Windows::Forms::AutoScaleMode::Font;
-            this->BackColor = System::Drawing::Color::FromArgb(10, 14, 26);
-            this->ClientSize = System::Drawing::Size(720, 460);
-            this->Controls->Add(this->_bar);
-            this->Controls->Add(this->_bg);
-            this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::None;
-            this->Name = L"SplashForm";
-            this->StartPosition = System::Windows::Forms::FormStartPosition::CenterScreen;
-            this->Text = L"Hi Script!";
+
+            this->Text            = Theme::AppName;
+            this->Size            = System::Drawing::Size(700, 500);
+            this->StartPosition   = FormStartPosition::CenterScreen;
+            this->FormBorderStyle = System::Windows::Forms::FormBorderStyle::FixedSingle;
+            this->MaximizeBox     = false;
+            this->BackColor       = Theme::Background;
+            this->DoubleBuffered  = true;
+
+            // Title
+            lblTitle = gcnew Label();
+            lblTitle->Text      = L"HUMAN RESOURCE\nMACHINE";
+            lblTitle->Font      = gcnew Drawing::Font("Consolas", 32, FontStyle::Bold);
+            lblTitle->ForeColor = Theme::Accent;
+            lblTitle->BackColor = Color::Transparent;
+            lblTitle->AutoSize  = false;
+            lblTitle->TextAlign = ContentAlignment::MiddleCenter;
+            lblTitle->Size      = System::Drawing::Size(660, 160);
+            lblTitle->Location  = Point(20, 50);
+
+            // Subtitle
+            lblSubtitle = gcnew Label();
+            lblSubtitle->Text      = L"Программируй. Оптимизируй. Побеждай.";
+            lblSubtitle->Font      = gcnew Drawing::Font("Segoe UI", 14, FontStyle::Italic);
+            lblSubtitle->ForeColor = Theme::TextSecondary;
+            lblSubtitle->BackColor = Color::Transparent;
+            lblSubtitle->AutoSize  = false;
+            lblSubtitle->TextAlign = ContentAlignment::MiddleCenter;
+            lblSubtitle->Size      = System::Drawing::Size(660, 30);
+            lblSubtitle->Location  = Point(20, 220);
+
+            // Play button
+            btnPlay = gcnew Button();
+            btnPlay->Text      = L"▶  ИГРАТЬ";
+            btnPlay->Font      = gcnew Drawing::Font("Consolas", 18, FontStyle::Bold);
+            btnPlay->ForeColor = Theme::Background;
+            btnPlay->BackColor = Theme::Accent;
+            btnPlay->FlatStyle = System::Windows::Forms::FlatStyle::Flat;
+            btnPlay->FlatAppearance->BorderSize = 0;
+            btnPlay->Size      = System::Drawing::Size(260, 60);
+            btnPlay->Location  = Point(220, 290);
+            btnPlay->Cursor    = Cursors::Hand;
+            btnPlay->Click    += gcnew EventHandler(this, &SplashForm::OnPlayClick);
+
+            // Author
+            lblAuthor = gcnew Label();
+            lblAuthor->Text      = String::Format(L"by {0}  •  v{1}", Theme::Developer, Theme::AppVersion);
+            lblAuthor->Font      = gcnew Drawing::Font("Segoe UI", 10);
+            lblAuthor->ForeColor = Theme::TextMuted;
+            lblAuthor->BackColor = Color::Transparent;
+            lblAuthor->AutoSize  = false;
+            lblAuthor->TextAlign = ContentAlignment::MiddleCenter;
+            lblAuthor->Size      = System::Drawing::Size(660, 25);
+            lblAuthor->Location  = Point(20, 420);
+
+            this->Controls->Add(lblTitle);
+            this->Controls->Add(lblSubtitle);
+            this->Controls->Add(btnPlay);
+            this->Controls->Add(lblAuthor);
+
+            // Glow animation
+            glowPhase = 0;
+            glowTimer = gcnew Timer(components);
+            glowTimer->Interval = 50;
+            glowTimer->Tick += gcnew EventHandler(this, &SplashForm::OnGlowTick);
+            glowTimer->Start();
+
             this->ResumeLayout(false);
         }
-#pragma endregion
 
-        System::Void OnLoadTick(System::Object^ /*sender*/, System::EventArgs^ /*e*/)
-        {
-            _progress += 2;
-            if (_progress > 100) _progress = 100;
-            _bar->Value = _progress;
-            Invalidate(false);
-            if (_progress >= 100) {
-                _loadTimer->Stop();
-                ProfileForm^ pf = gcnew ProfileForm();
-                this->Hide();
-                if (pf->ShowDialog() == System::Windows::Forms::DialogResult::Cancel) {
-                    Application::Exit();
-                }
-                this->Close();
-            }
+        void OnGlowTick(Object^, EventArgs^) {
+            glowPhase += 0.05f;
+            if (glowPhase > 6.2832f) glowPhase -= 6.2832f;
+            int alpha = (int)(180 + 75 * Math::Sin(glowPhase));
+            if (alpha > 255) alpha = 255;
+            if (alpha < 100) alpha = 100;
+            lblTitle->ForeColor = Color::FromArgb(alpha, Theme::Accent.R, Theme::Accent.G, Theme::Accent.B);
         }
+
+        void OnPlayClick(Object^, EventArgs^);
     };
 }

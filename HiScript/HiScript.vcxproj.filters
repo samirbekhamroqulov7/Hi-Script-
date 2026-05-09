@@ -1,13 +1,36 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Forms"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000001}</UniqueIdentifier></Filter>
-    <Filter Include="Models"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000002}</UniqueIdentifier></Filter>
-    <Filter Include="Data"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000003}</UniqueIdentifier></Filter>
-    <Filter Include="Controls"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000004}</UniqueIdentifier></Filter>
-    <Filter Include="Services"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000005}</UniqueIdentifier></Filter>
-    <Filter Include="Localization"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000006}</UniqueIdentifier></Filter>
-    <Filter Include="Util"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000007}</UniqueIdentifier></Filter>
-    <Filter Include="Content"><UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000008}</UniqueIdentifier></Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Forms">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Theme.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Theme.h" />
+    <ClInclude Include="Engine\Instruction.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine\Level.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine\HRMEngine.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\SplashForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\LevelSelectForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\GameForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
