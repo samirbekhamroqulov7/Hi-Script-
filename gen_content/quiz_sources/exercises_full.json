@@ -1,0 +1,832 @@
+{
+  "python": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "description": "# Instructions\n\nThe classical introductory exercise.\nJust say \"Hello, World!\".\n\n[\"Hello, World!\"][hello-world] is the traditional first program for beginning programming in a new language or environment.\n\nThe objectives are simple:\n\n- Modify the provided code so that it produces the string \"Hello, World!\".\n- Run the test suite and make sure that it succeeds.\n- Submit your solution and check it at the website.\n\nIf everything goes well, you will be ready to fetch your first real exercise.\n\n[hello-",
+      "topics": []
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "description": "# Instructions\n\nYour task is to determine whether a given year is a leap year.\n",
+      "topics": [
+        "bools"
+      ]
+    },
+    {
+      "slug": "triangle",
+      "name": "Triangle",
+      "description": "# Instructions\n\nDetermine if a triangle is equilateral, isosceles, or scalene.\n\nAn _equilateral_ triangle has all three sides the same length.\n\nAn _isosceles_ triangle has at least two sides the same length.\n(It is sometimes specified as having exactly two sides the same length, but for the purposes of this exercise we'll say at least two.)\n\nA _scalene_ triangle has all sides of different lengths.\n\n## Note\n\nFor a shape to be a triangle at all, all sides have to be of length > 0, and the sum of t",
+      "topics": [
+        "bools"
+      ]
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "description": "# Instructions\n\nCalculate the number of grains of wheat on a chessboard.\n\nA chessboard has 64 squares.\nSquare 1 has one grain, square 2 has two grains, square 3 has four grains, and so on, doubling each time.\n\nWrite code that calculates:\n\n- the number of grains on a given square\n- the total number of grains on the chessboard\n",
+      "topics": [
+        "numbers"
+      ]
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "description": "# Instructions\n\nAn [Armstrong number][armstrong-number] is a number that is the sum of its own digits each raised to the power of the number of digits.\n\nFor example:\n\n- 9 is an Armstrong number, because `9 = 9^1 = 9`\n- 10 is _not_ an Armstrong number, because `10 != 1^2 + 0^2 = 1`\n- 153 is an Armstrong number, because: `153 = 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153`\n- 154 is _not_ an Armstrong number, because: `154 != 1^3 + 5^3 + 4^3 = 1 + 125 + 64 = 190`\n\nWrite some code to determine whether a num",
+      "topics": [
+        "numbers"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "description": "# Instructions\n\nGiven a positive integer, return the number of steps it takes to reach 1 according to the rules of the Collatz Conjecture.\n",
+      "topics": [
+        "numbers"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "description": "# Instructions\n\nYour task is to determine what Bob will reply to someone when they say something to him or ask him a question.\n\nBob only ever answers one of five things:\n\n- **\"Sure.\"**\n  This is his response if you ask him a question, such as \"How are you?\"\n  The convention used for questions is that it ends with a question mark.\n- **\"Whoa, chill out!\"**\n  This is his answer if you YELL AT HIM.\n  The convention used for yelling is ALL CAPITAL LETTERS.\n- **\"Calm down, I know what I'm doing!\"**\n  ",
+      "topics": [
+        "conditionals"
+      ]
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "description": "# Instructions\n\nYour task is to convert a number into its corresponding raindrop sounds.\n\nIf a given number:\n\n- is divisible by 3, add \"Pling\" to the result.\n- is divisible by 5, add \"Plang\" to the result.\n- is divisible by 7, add \"Plong\" to the result.\n- **is not** divisible by 3, 5, or 7, the result should be the number as a string.\n\n## Examples\n\n- 28 is divisible by 7, but not 3 or 5, so the result would be `\"Plong\"`.\n- 30 is divisible by 3 and 5, but not 7, so the result would be `\"PlingPlan",
+      "topics": [
+        "conditionals"
+      ]
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "description": "# Instructions\n\nCalculate the points scored in a single toss of a Darts game.\n\n[Darts][darts] is a game where players throw darts at a [target][darts-target].\n\nIn our particular instance of the game, the target rewards 4 different amounts of points, depending on where the dart lands:\n\n![Our dart scoreboard with values from a complete miss to a bullseye](https://assets.exercism.org/images/exercises/darts/darts-scoreboard.svg)\n\n- If the dart lands outside the target, player earns no points (0 poin",
+      "topics": [
+        "comparisons"
+      ]
+    },
+    {
+      "slug": "perfect-numbers",
+      "name": "Perfect Numbers",
+      "description": "# Instructions\n\nDetermine if a number is perfect, abundant, or deficient based on Nicomachus' (60 - 120 CE) classification scheme for positive integers.\n\nThe Greek mathematician [Nicomachus][nicomachus] devised a classification scheme for positive integers, identifying each as belonging uniquely to the categories of [perfect](#perfect), [abundant](#abundant), or [deficient](#deficient) based on their [aliquot sum][aliquot-sum].\nThe _aliquot sum_ is defined as the sum of the factors of a number n",
+      "topics": [
+        "comparisons"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "description": "# Instructions\n\nYour task is to reverse a given string.\n\nSome examples:\n\n- Turn `\"stressed\"` into `\"desserts\"`.\n- Turn `\"strops\"` into `\"sports\"`.\n- Turn `\"racecar\"` into `\"racecar\"`.\n",
+      "topics": [
+        "sequences"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "description": "# Instructions\n\nYour task is to figure out if a sentence is a pangram.\n\nA pangram is a sentence using every letter of the alphabet at least once.\nIt is case insensitive, so it doesn't matter if a letter is lower-case (e.g. `k`) or upper-case (e.g. `K`).\n\nFor this exercise, a sentence is a pangram if it contains each of the 26 letters in the English alphabet.\n",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "description": "# Instructions\n\nDetermine if a word or phrase is an isogram.\n\nAn isogram (also known as a \"non-pattern word\") is a word or phrase without a repeating letter, however spaces and hyphens are allowed to appear multiple times.\n\nExamples of isograms:\n\n- lumberjacks\n- background\n- downstream\n- six-year-old\n\nThe word _isograms_, however, is not an isogram, because the s repeats.\n",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "isbn-verifier",
+      "name": "ISBN Verifier",
+      "description": "# Instructions\n\nThe [ISBN-10 verification process][isbn-verification] is used to validate book identification numbers.\nThese normally contain dashes and look like: `3-598-21508-8`\n\n## ISBN\n\nThe ISBN-10 format is 9 digits (0 to 9) plus one check character (either a digit or an X only).\nIn the case the check character is an X, this represents the value '10'.\nThese may be communicated with or without hyphens, and can be checked for their validity by the following formula:\n\n```text\n(d₁ * 10 + d₂ * 9",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "rotational-cipher",
+      "name": "Rotational Cipher",
+      "description": "# Instructions\n\nCreate an implementation of the rotational cipher, also sometimes called the Caesar cipher.\n\nThe Caesar cipher is a simple shift cipher that relies on transposing all the letters in the alphabet using an integer key between `0` and `26`.\nUsing a key of `0` or `26` will always yield the same output due to modular arithmetic.\nThe letter is shifted for as many values as the value of the key.\n\nThe general notation for rotational ciphers is `ROT + <key>`.\nThe most commonly used rotati",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "description": "# Instructions\n\nYour task is to determine the RNA complement of a given DNA sequence.\n\nBoth DNA and RNA strands are a sequence of nucleotides.\n\nThe four nucleotides found in DNA are adenine (**A**), cytosine (**C**), guanine (**G**), and thymine (**T**).\n\nThe four nucleotides found in RNA are adenine (**A**), cytosine (**C**), guanine (**G**), and uracil (**U**).\n\nGiven a DNA strand, its transcribed RNA strand is formed by replacing each nucleotide with its complement:\n\n- `G` -> `C`\n- `C` -> `G`",
+      "topics": [
+        "string-methods"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know only three things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n  To get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\n- Each band acts as a digit of a number.\n  For examp",
+      "topics": [
+        "list-methods"
+      ]
+    },
+    {
+      "slug": "resistor-color-expert",
+      "name": "Resistor Color Expert",
+      "description": "# Instructions\n\nIn this exercise, you are going to create a helpful program so that you don't have to remember the values of the bands.\nThe program will take 1, 4, or 5 colors as input and output the correct value in ohms.\nThe color bands are encoded as follows:\n\n- black: 0\n- brown: 1\n- red: 2\n- orange: 3\n- yellow: 4\n- green: 5\n- blue: 6\n- violet: 7\n- grey: 8\n- white: 9\n\nIn [`Resistor Color Trio`][resistor-color-trio-exercise] you decoded the first three color bands.\nFor instance: orange-orange-",
+      "topics": [
+        "list-methods"
+      ]
+    }
+  ],
+  "javascript": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "description": "# Instructions\n\nThe classical introductory exercise.\nJust say \"Hello, World!\".\n\n[\"Hello, World!\"][hello-world] is the traditional first program for beginning programming in a new language or environment.\n\nThe objectives are simple:\n\n- Modify the provided code so that it produces the string \"Hello, World!\".\n- Run the test suite and make sure that it succeeds.\n- Submit your solution and check it at the website.\n\nIf everything goes well, you will be ready to fetch your first real exercise.\n\n[hello-",
+      "topics": [
+        "conditionals",
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "description": "# Instructions\n\nYour task is to determine what you will say as you give away the extra cookie.\n\nIf you know the person's name (e.g. if they're named Do-yun), then you will say:\n\n```text\nOne for Do-yun, one for me.\n```\n\nIf you don't know the person's name, you will say _you_ instead.\n\n```text\nOne for you, one for me.\n```\n\nHere are some examples:\n\n| Name   | Dialogue                    |\n| :----- | :-------------------------- |\n| Alice  | One for Alice, one for me.  |\n| Bohdan | One for Bohdan, on",
+      "topics": [
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": [
+        "arrays",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": [
+        "strings",
+        "arrays"
+      ]
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "description": "# Instructions\n\nYour task is to determine the date and time one gigasecond after a certain date.\n\nA gigasecond is one thousand million seconds.\nThat is a one with nine zeros after it.\n\nIf you were born on _January 24th, 2015 at 22:00 (10:00:00pm)_, then you would be a gigasecond old on _October 2nd, 2046 at 23:46:40 (11:46:40pm)_.\n",
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "slug": "line-up",
+      "name": "Line Up",
+      "description": "# Instructions\n\nGiven a name and a number, your task is to produce a sentence using that name and that number as an [ordinal numeral][ordinal-numeral].\nYaʻqūb expects to use numbers from 1 up to 999.\n\nRules:\n\n- Numbers ending in 1 (unless ending in 11) → `\"st\"`\n- Numbers ending in 2 (unless ending in 12) → `\"nd\"`\n- Numbers ending in 3 (unless ending in 13) → `\"rd\"`\n- All other numbers → `\"th\"`\n\nExamples:\n\n- `\"Mary\", 1` → `\"Mary, you are the 1st customer we serve today. Thank you!\"`\n- `\"John\", 12",
+      "topics": [
+        "numbers",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "description": "# Instructions\n\nYour task is to determine the RNA complement of a given DNA sequence.\n\nBoth DNA and RNA strands are a sequence of nucleotides.\n\nThe four nucleotides found in DNA are adenine (**A**), cytosine (**C**), guanine (**G**), and thymine (**T**).\n\nThe four nucleotides found in RNA are adenine (**A**), cytosine (**C**), guanine (**G**), and uracil (**U**).\n\nGiven a DNA strand, its transcribed RNA strand is formed by replacing each nucleotide with its complement:\n\n- `G` -> `C`\n- `C` -> `G`",
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "description": "# Instructions\n\nGiven an age in seconds, calculate how old someone would be on a planet in our Solar System.\n\nOne Earth year equals 365.25 Earth days, or 31,557,600 seconds.\nIf you were told someone was 1,000,000,000 seconds old, their age would be 31.69 Earth-years.\n\nFor the other planets, you have to account for their orbital period in Earth Years:\n\n| Planet  | Orbital period in Earth Years |\n| ------- | ----------------------------- |\n| Mercury | 0.2408467                     |\n| Venus   | 0.",
+      "topics": [
+        "floating_point_numbers"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "description": "# Instructions\n\nYour task is to figure out if a sentence is a pangram.\n\nA pangram is a sentence using every letter of the alphabet at least once.\nIt is case insensitive, so it doesn't matter if a letter is lower-case (e.g. `k`) or upper-case (e.g. `K`).\n\nFor this exercise, a sentence is a pangram if it contains each of the 26 letters in the English alphabet.\n",
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "lists",
+        "maps",
+        "searching",
+        "strings"
+      ]
+    },
+    {
+      "slug": "matrix",
+      "name": "Matrix",
+      "description": "# Instructions\n\nGiven a string representing a matrix of numbers, return the rows and columns of that matrix.\n\nSo given a string with embedded newlines like:\n\n```text\n9 8 7\n5 3 2\n6 6 7\n```\n\nrepresenting this matrix:\n\n```text\n    1  2  3\n  |---------\n1 | 9  8  7\n2 | 5  3  2\n3 | 6  6  7\n```\n\nyour code should be able to spit out:\n\n- A list of the rows, reading each row left-to-right while moving top-to-bottom across the rows,\n- A list of the columns, reading each column top-to-bottom while moving fr",
+      "topics": [
+        "arrays",
+        "conditionals",
+        "loops",
+        "matrices",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "description": "# Instructions\n\nYour task is to determine what Bob will reply to someone when they say something to him or ask him a question.\n\nBob only ever answers one of five things:\n\n- **\"Sure.\"**\n  This is his response if you ask him a question, such as \"How are you?\"\n  The convention used for questions is that it ends with a question mark.\n- **\"Whoa, chill out!\"**\n  This is his answer if you YELL AT HIM.\n  The convention used for yelling is ALL CAPITAL LETTERS.\n- **\"Calm down, I know what I'm doing!\"**\n  ",
+      "topics": [
+        "conditionals",
+        "pattern_recognition",
+        "polymorphism",
+        "regular_expressions",
+        "strings"
+      ]
+    },
+    {
+      "slug": "book-store",
+      "name": "Book Store",
+      "description": "# Instructions\n\nTo try and encourage more sales of different books from a popular 5 book series, a bookshop has decided to offer discounts on multiple book purchases.\n\nOne copy of any of the five books costs $8.\n\nIf, however, you buy two different books, you get a 5% discount on those two books.\n\nIf you buy 3 different books, you get a 10% discount.\n\nIf you buy 4 different books, you get a 20% discount.\n\nIf you buy all 5, you get a 25% discount.\n\nNote that if you buy four books, of which 3 are d",
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "lists",
+        "sorting"
+      ]
+    },
+    {
+      "slug": "pascals-triangle",
+      "name": "Pascal's Triangle",
+      "description": "# Instructions\n\nYour task is to output the first N rows of Pascal's triangle.\n\n[Pascal's triangle][wikipedia] is a triangular array of positive integers.\n\nIn Pascal's triangle, the number of values in a row is equal to its row number (which starts at one).\nTherefore, the first row has one value, the second row has two values, and so on.\n\nThe first (topmost) row has a single value: `1`.\nSubsequent rows' values are computed by adding the numbers directly to the right and left of the current positi",
+      "topics": [
+        "conditionals",
+        "loops",
+        "math",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "split-second-stopwatch",
+      "name": "Split Second Stopwatch",
+      "description": "# Instructions\n\nYour task is to build a stopwatch to keep precise track of lap times.\n\nThe stopwatch uses four commands (start, stop, lap, and reset) to keep track of:\n\n1. The current lap's tracked time\n2. Previously recorded lap times\n\nWhat commands can be used depends on which state the stopwatch is in:\n\n1. Ready: initial state\n2. Running: tracking time\n3. Stopped: not tracking time\n\n| Command | Begin state | End state | Effect                                                   |\n| ------- | --",
+      "topics": []
+    },
+    {
+      "slug": "linked-list",
+      "name": "Linked List",
+      "description": "# Instructions\n\nYour team has decided to use a doubly linked list to represent each train route in the schedule.\nEach station along the train's route will be represented by a node in the linked list.\n\nYou don't need to worry about arrival and departure times at the stations.\nEach station will simply be represented by a number.\n\nRoutes can be extended, adding stations to the beginning or end of a route.\nThey can also be shortened by removing stations from the beginning or the end of a route.\n\nSom",
+      "topics": [
+        "algorithms",
+        "arrays",
+        "conditionals",
+        "data_structures",
+        "loops",
+        "lists",
+        "optional_values"
+      ]
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "description": "# Instructions\n\nGiven students' names along with the grade they are in, create a roster for the school.\n\nIn the end, you should be able to:\n\n- Add a student's name to the roster for a grade:\n  - \"Add Jim to grade 2.\"\n  - \"OK.\"\n- Get a list of all students enrolled in a grade:\n  - \"Which students are in grade 2?\"\n  - \"We've only got Jim right now.\"\n- Get a sorted list of all students in all grades.\n  Grades should be sorted as 1, 2, 3, etc., and students within a grade should be sorted alphabetic",
+      "topics": [
+        "arrays",
+        "maps",
+        "sorting"
+      ]
+    },
+    {
+      "slug": "list-ops",
+      "name": "List Ops",
+      "description": "# Instructions\n\nImplement basic list operations.\n\nIn functional languages list operations like `length`, `map`, and `reduce` are very common.\nImplement a series of basic list operations, without using existing functions.\n\nThe precise number and names of the operations to be implemented will be track dependent to avoid conflicts with existing names, but the general operations you will implement include:\n\n- `append` (_given two lists, add all items in the second list to the end of the first list_)",
+      "topics": [
+        "data_structures",
+        "loops",
+        "lists",
+        "recursion"
+      ]
+    },
+    {
+      "slug": "robot-name",
+      "name": "Robot Name",
+      "description": "# Instructions\n\nManage robot factory settings.\n\nWhen a robot comes off the factory floor, it has no name.\n\nThe first time you turn on a robot, a random name is generated in the format of two uppercase letters followed by three digits, such as RX837 or BC811.\n\nEvery once in a while we need to reset a robot to its factory settings, which means that its name gets wiped.\nThe next time you ask, that robot will respond with a new random name.\n\nThe names must be random: they should not follow a predict",
+      "topics": [
+        "conditionals",
+        "exception_handling",
+        "randomness",
+        "regular_expressions",
+        "sets"
+      ]
+    },
+    {
+      "slug": "simple-cipher",
+      "name": "Simple Cipher",
+      "description": "# Instructions\n\nCreate an implementation of the [Vigenère cipher][wiki].\nThe Vigenère cipher is a simple substitution cipher.\n\n## Cipher terminology\n\nA cipher is an algorithm used to encrypt, or encode, a string.\nThe unencrypted string is called the _plaintext_ and the encrypted string is called the _ciphertext_.\nConverting plaintext to ciphertext is called _encoding_ while the reverse is called _decoding_.\n\nIn a _substitution cipher_, each plaintext letter is replaced with a ciphertext letter w",
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "randomness",
+        "strings",
+        "text_formatting",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "wordy",
+      "name": "Wordy",
+      "description": "# Instructions\n\nParse and evaluate simple math word problems returning the answer as an integer.\n\n## Iteration 0 — Numbers\n\nProblems with no operations simply evaluate to the number given.\n\n> What is 5?\n\nEvaluates to 5.\n\n## Iteration 1 — Addition\n\nAdd two numbers together.\n\n> What is 5 plus 13?\n\nEvaluates to 18.\n\nHandle large numbers and negative numbers.\n\n## Iteration 2 — Subtraction, Multiplication and Division\n\nNow, perform the other three operations.\n\n> What is 7 minus 5?\n\n2\n\n> What is 6 mul",
+      "topics": [
+        "conditionals",
+        "loops",
+        "exception_handling",
+        "parsing",
+        "pattern_recognition",
+        "regular_expressions",
+        "strings"
+      ]
+    }
+  ],
+  "java": [
+    {
+      "slug": "accumulate",
+      "name": "Accumulate",
+      "description": "# Instructions\n\nImplement the `accumulate` operation, which, given a collection and an\noperation to perform on each element of the collection, returns a new\ncollection containing the result of applying that operation to each element of\nthe input collection.\n\nGiven the collection of numbers:\n\n- 1, 2, 3, 4, 5\n\nAnd the operation:\n\n- square a number (`x => x * x`)\n\nYour code should be able to produce the collection of squares:\n\n- 1, 4, 9, 16, 25\n\nCheck out the test suite to see the expected function",
+      "topics": []
+    },
+    {
+      "slug": "binary",
+      "name": "Binary",
+      "description": "# Instructions\n\nConvert a binary number, represented as a string (e.g. '101010'), to its decimal equivalent using first principles.\n\nImplement binary to decimal conversion. Given a binary input\nstring, your program should produce a decimal output. The\nprogram should handle invalid inputs.\n\n## Note\n\n- Implement the conversion yourself.\n  Do not use something else to perform the conversion for you.\n\n## About Binary (Base-2)\n\nDecimal is a base-10 system.\n\nA number 23 in base 10 notation can be unde",
+      "topics": []
+    },
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "description": "# Instructions\n\nThe classical introductory exercise.\nJust say \"Hello, World!\".\n\n[\"Hello, World!\"][hello-world] is the traditional first program for beginning programming in a new language or environment.\n\nThe objectives are simple:\n\n- Modify the provided code so that it produces the string \"Hello, World!\".\n- Run the test suite and make sure that it succeeds.\n- Submit your solution and check it at the website.\n\nIf everything goes well, you will be ready to fetch your first real exercise.\n\n[hello-",
+      "topics": []
+    },
+    {
+      "slug": "hexadecimal",
+      "name": "Hexadecimal",
+      "description": "# Instructions\n\nConvert a hexadecimal number, represented as a string (e.g. \"10af8c\"), to its decimal equivalent using first principles (i.e. no, you may not use built-in or external libraries to accomplish the conversion).\n\nOn the web we use hexadecimal to represent colors, e.g. green: 008000,\nteal: 008080, navy: 000080).\n\nThe program should handle invalid hexadecimal strings.\n",
+      "topics": []
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "description": "# Instructions\n\nYour task is to determine whether a given year is a leap year.\n",
+      "topics": []
+    },
+    {
+      "slug": "octal",
+      "name": "Octal",
+      "description": "# Instructions\n\nConvert an octal number, represented as a string (e.g. '1735263'), to its\ndecimal equivalent using first principles (i.e. no, you may not use built-in or\nexternal libraries to accomplish the conversion).\n\nImplement octal to decimal conversion.  Given an octal input\nstring, your program should produce a decimal output.\n\n## Note\n\n- Implement the conversion yourself.\n  Do not use something else to perform the conversion for you.\n- Treat invalid input as octal 0.\n\n## About Octal (Bas",
+      "topics": []
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "description": "# Instructions\n\nYour task is to reverse a given string.\n\nSome examples:\n\n- Turn `\"stressed\"` into `\"desserts\"`.\n- Turn `\"strops\"` into `\"sports\"`.\n- Turn `\"racecar\"` into `\"racecar\"`.\n",
+      "topics": []
+    },
+    {
+      "slug": "strain",
+      "name": "Strain",
+      "description": "# Instructions\n\nImplement the `keep` and `discard` operation on collections. Given a collection\nand a predicate on the collection's elements, `keep` returns a new collection\ncontaining those elements where the predicate is true, while `discard` returns\na new collection containing those elements where the predicate is false.\n\nFor example, given the collection of numbers:\n\n- 1, 2, 3, 4, 5\n\nAnd the predicate:\n\n- is the number even?\n\nThen your keep operation should produce:\n\n- 2, 4\n\nWhile your disca",
+      "topics": []
+    },
+    {
+      "slug": "trinary",
+      "name": "Trinary",
+      "description": "# Instructions\n\nConvert a trinary number, represented as a string (e.g. '102012'), to its\ndecimal equivalent using first principles.\n\nThe program should consider strings specifying an invalid trinary as the\nvalue 0.\n\nTrinary numbers contain three symbols: 0, 1, and 2.\n\nThe last place in a trinary number is the 1's place. The second to last\nis the 3's place, the third to last is the 9's place, etc.\n\n```shell\n# \"102012\"\n    1       0       2       0       1       2    # the number\n1*3^5 + 0*3^4 + ",
+      "topics": []
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "description": "# Instructions\n\nYour task is to determine what you will say as you give away the extra cookie.\n\nIf you know the person's name (e.g. if they're named Do-yun), then you will say:\n\n```text\nOne for Do-yun, one for me.\n```\n\nIf you don't know the person's name, you will say _you_ instead.\n\n```text\nOne for you, one for me.\n```\n\nHere are some examples:\n\n| Name   | Dialogue                    |\n| :----- | :-------------------------- |\n| Alice  | One for Alice, one for me.  |\n| Bohdan | One for Bohdan, on",
+      "topics": []
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "description": "# Instructions\n\nAn [Armstrong number][armstrong-number] is a number that is the sum of its own digits each raised to the power of the number of digits.\n\nFor example:\n\n- 9 is an Armstrong number, because `9 = 9^1 = 9`\n- 10 is _not_ an Armstrong number, because `10 != 1^2 + 0^2 = 1`\n- 153 is an Armstrong number, because: `153 = 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153`\n- 154 is _not_ an Armstrong number, because: `154 != 1^3 + 5^3 + 4^3 = 1 + 125 + 64 = 190`\n\nWrite some code to determine whether a num",
+      "topics": []
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "description": "# Instructions\n\nCalculate the points scored in a single toss of a Darts game.\n\n[Darts][darts] is a game where players throw darts at a [target][darts-target].\n\nIn our particular instance of the game, the target rewards 4 different amounts of points, depending on where the dart lands:\n\n![Our dart scoreboard with values from a complete miss to a bullseye](https://assets.exercism.org/images/exercises/darts/darts-scoreboard.svg)\n\n- If the dart lands outside the target, player earns no points (0 poin",
+      "topics": []
+    },
+    {
+      "slug": "dnd-character",
+      "name": "D&D Character",
+      "description": "# Instructions\n\nFor a game of [Dungeons & Dragons][dnd], each player starts by generating a character they can play with.\nThis character has, among other things, six abilities; strength, dexterity, constitution, intelligence, wisdom and charisma.\nThese six abilities have scores that are determined randomly.\nYou do this by rolling four 6-sided dice and recording the sum of the largest three dice.\nYou do this six times, once for each ability.\n\nYour character's initial hitpoints are 10 + your chara",
+      "topics": []
+    },
+    {
+      "slug": "dot-dsl",
+      "name": "DOT DSL",
+      "description": "# Instructions\n\nA [Domain Specific Language (DSL)][dsl] is a small language optimized for a specific domain.\nSince a DSL is targeted, it can greatly impact productivity/understanding by allowing the writer to declare _what_ they want rather than _how_.\n\nOne problem area where they are applied are complex customizations/configurations.\n\nFor example the [DOT language][dot-language] allows you to write a textual description of a graph which is then transformed into a picture by one of the [Graphviz",
+      "topics": []
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "description": "# Instructions\n\nCalculate the number of grains of wheat on a chessboard.\n\nA chessboard has 64 squares.\nSquare 1 has one grain, square 2 has two grains, square 3 has four grains, and so on, doubling each time.\n\nWrite code that calculates:\n\n- the number of grains on a given square\n- the total number of grains on the chessboard\n",
+      "topics": []
+    },
+    {
+      "slug": "high-scores",
+      "name": "High Scores",
+      "description": "# Instructions\n\nManage a game player's High Score list.\n\nYour task is to build a high-score component of the classic Frogger game, one of the highest selling and most addictive games of all time, and a classic of the arcade era.\nYour task is to write methods that return the highest score from the list, the last added score and the three highest scores.\n",
+      "topics": []
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": []
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": []
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know only three things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n  To get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\n- Each band acts as a digit of a number.\n  For examp",
+      "topics": []
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "description": "# Instructions\n\nYour task is to determine the RNA complement of a given DNA sequence.\n\nBoth DNA and RNA strands are a sequence of nucleotides.\n\nThe four nucleotides found in DNA are adenine (**A**), cytosine (**C**), guanine (**G**), and thymine (**T**).\n\nThe four nucleotides found in RNA are adenine (**A**), cytosine (**C**), guanine (**G**), and uracil (**U**).\n\nGiven a DNA strand, its transcribed RNA strand is formed by replacing each nucleotide with its complement:\n\n- `G` -> `C`\n- `C` -> `G`",
+      "topics": []
+    }
+  ],
+  "go": [
+    {
+      "slug": "accumulate",
+      "name": "Accumulate",
+      "description": "# Instructions\n\nImplement the `accumulate` operation, which, given a collection and an\noperation to perform on each element of the collection, returns a new\ncollection containing the result of applying that operation to each element of\nthe input collection.\n\nGiven the collection of strings:\n\n- \"cat\", \"Dog\", \"b4t\", \"gO\"\n\nAnd the operation:\n\n- upcase a string\n\nYour code should be able to produce the collection of strings:\n\n- \"CAT\", \"DOG\", \"B4T, \"GO\"\n\nCheck out the test suite to see the expected fu",
+      "topics": []
+    },
+    {
+      "slug": "binary",
+      "name": "Binary",
+      "description": "# Instructions\n\nConvert a binary number, represented as a string (e.g. '101010'), to its decimal equivalent using first principles.\n\nImplement binary to decimal conversion.\nGiven a binary input string, your program should produce a decimal output.\nThe program should handle invalid inputs.\n\n## Note\n\n- Implement the conversion yourself.\n  Do not use something else to perform the conversion for you.\n\n## About Binary (Base-2)\n\nDecimal is a base-10 system.\n\nA number 23 in base 10 notation can be unde",
+      "topics": []
+    },
+    {
+      "slug": "counter",
+      "name": "Counter",
+      "description": "# Instructions\n\n**NOTE: This exercise has been deprecated.**\n\nPlease see the discussion in [https://github.com/exercism/problem-specifications/issues/80](https://github.com/exercism/problem-specifications/issues/80) for more context.\n\n---\n\nDesign a test suite for a line/letter/character counter tool.\n\nThis is a special exercise.\nInstead of creating code that works with an existing test suite you get to define the test suite.\nTo help you several variations of the code under test have been provide",
+      "topics": []
+    },
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "description": "# Instructions\n\nThe classical introductory exercise.\nJust say \"Hello, World!\".\n\n[\"Hello, World!\"][hello-world] is the traditional first program for beginning programming in a new language or environment.\n\nThe objectives are simple:\n\n- Modify the provided code so that it produces the string \"Hello, World!\".\n- Run the test suite and make sure that it succeeds.\n- Submit your solution and check it at the website.\n\nIf everything goes well, you will be ready to fetch your first real exercise.\n\n[hello-",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "hexadecimal",
+      "name": "Hexadecimal",
+      "description": "# Instructions\n\nConvert a hexadecimal number, represented as a string (e.g. \"10af8c\"), to its decimal equivalent using first principles (i.e. no, you may not use built-in or external libraries to accomplish the conversion).\n\nOn the web we use hexadecimal to represent colors, e.g. green: 008000,\nteal: 008080, navy: 000080).\n\nThe program should handle invalid hexadecimal strings.\n",
+      "topics": []
+    },
+    {
+      "slug": "octal",
+      "name": "Octal",
+      "description": "# Instructions\n\nConvert an octal number, represented as a string (e.g. '1735263'), to its\ndecimal equivalent using first principles (i.e. no, you may not use built-in or\nexternal libraries to accomplish the conversion).\n\nImplement octal to decimal conversion.\nGiven an octal input string, your program should produce a decimal output.\n\n## Note\n\n- Implement the conversion yourself.\n  Do not use something else to perform the conversion for you.\n- Treat invalid input as octal 0.\n\n## About Octal (Base",
+      "topics": []
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "description": "# Instructions\n\nYour task is to convert a number into its corresponding raindrop sounds.\n\nIf a given number:\n\n- is divisible by 3, add \"Pling\" to the result.\n- is divisible by 5, add \"Plang\" to the result.\n- is divisible by 7, add \"Plong\" to the result.\n- **is not** divisible by 3, 5, or 7, the result should be the number as a string.\n\n## Examples\n\n- 28 is divisible by 7, but not 3 or 5, so the result would be `\"Plong\"`.\n- 30 is divisible by 3 and 5, but not 7, so the result would be `\"PlingPlan",
+      "topics": [
+        "conditionals",
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "trinary",
+      "name": "Trinary",
+      "description": "# Instructions\n\nConvert a trinary number, represented as a string (e.g. '102012'), to its decimal equivalent using first principles.\n\nThe program should consider strings specifying an invalid trinary as the value 0.\n\nTrinary numbers contain three symbols: 0, 1, and 2.\n\nThe last place in a trinary number is the 1's place.\nThe second to last is the 3's place, the third to last is the 9's place, etc.\n\n```shell\n# \"102012\"\n    1       0       2       0       1       2    # the number\n1*3^5 + 0*3^4 + ",
+      "topics": []
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "description": "# Instructions\n\nYour task is to determine what you will say as you give away the extra cookie.\n\nIf you know the person's name (e.g. if they're named Do-yun), then you will say:\n\n```text\nOne for Do-yun, one for me.\n```\n\nIf you don't know the person's name, you will say _you_ instead.\n\n```text\nOne for you, one for me.\n```\n\nHere are some examples:\n\n| Name   | Dialogue                    |\n| :----- | :-------------------------- |\n| Alice  | One for Alice, one for me.  |\n| Bohdan | One for Bohdan, on",
+      "topics": [
+        "conditionals",
+        "strings"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "description": "# Instructions\n\nGiven a positive integer, return the number of steps it takes to reach 1 according to the rules of the Collatz Conjecture.\n",
+      "topics": [
+        "conditionals",
+        "control_flow_loops",
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "description": "# Instructions\n\nCalculate the points scored in a single toss of a Darts game.\n\n[Darts][darts] is a game where players throw darts at a [target][darts-target].\n\nIn our particular instance of the game, the target rewards 4 different amounts of points, depending on where the dart lands:\n\n![Our dart scoreboard with values from a complete miss to a bullseye](https://assets.exercism.org/images/exercises/darts/darts-scoreboard.svg)\n\n- If the dart lands outside the target, player earns no points (0 poin",
+      "topics": [
+        "conditionals",
+        "math"
+      ]
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "description": "# Instructions\n\nFind the difference between the square of the sum and the sum of the squares of the first N natural numbers.\n\nThe square of the sum of the first ten natural numbers is\n(1 + 2 + ... + 10)² = 55² = 3025.\n\nThe sum of the squares of the first ten natural numbers is\n1² + 2² + ... + 10² = 385.\n\nHence the difference between the square of the sum of the first ten natural numbers and the sum of the squares of the first ten natural numbers is 3025 - 385 = 2640.\n\nYou are not expected to dis",
+      "topics": [
+        "algorithms",
+        "math"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "description": "# Instructions\n\nCalculate the Hamming distance between two DNA strands.\n\nWe read DNA using the letters C, A, G and T.\nTwo strands might look like this:\n\n    GAGCCTACTAACGGGAT\n    CATCGTAATGACGGCCT\n    ^ ^ ^  ^ ^    ^^\n\nThey have 7 differences, and therefore the Hamming distance is 7.\n\n## Implementation notes\n\nThe Hamming distance is only defined for sequences of equal length, so an attempt to calculate it between sequences of different lengths should not work.\n",
+      "topics": [
+        "equality",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "description": "# Instructions\n\nDetermine if a word or phrase is an isogram.\n\nAn isogram (also known as a \"non-pattern word\") is a word or phrase without a repeating letter, however spaces and hyphens are allowed to appear multiple times.\n\nExamples of isograms:\n\n- lumberjacks\n- background\n- downstream\n- six-year-old\n\nThe word _isograms_, however, is not an isogram, because the s repeats.\n",
+      "topics": [
+        "sequences",
+        "strings"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "description": "# Instructions\n\nYour task is to determine whether a given year is a leap year.\n",
+      "topics": [
+        "booleans",
+        "conditionals",
+        "integers",
+        "logic"
+      ]
+    },
+    {
+      "slug": "luhn",
+      "name": "Luhn",
+      "description": "# Instructions\n\nDetermine whether a number is valid according to the [Luhn formula][luhn].\n\nThe number will be provided as a string.\n\n## Validating a number\n\nStrings of length 1 or less are not valid.\nSpaces are allowed in the input, but they should be stripped before checking.\nAll other non-digit characters are disallowed.\n\n## Examples\n\n### Valid credit card number\n\nThe number to be checked is `4539 3195 0343 6467`.\n\nThe first step of the Luhn algorithm is to start at the end of the number and ",
+      "topics": [
+        "algorithms",
+        "integers",
+        "strings"
+      ]
+    },
+    {
+      "slug": "micro-blog",
+      "name": "Micro Blog",
+      "description": "# Instructions\n\nYou have identified a gap in the social media market for very very short posts.\nNow that Twitter allows 280 character posts, people wanting quick social media updates aren't being served.\nYou decide to create your own social media network.\n\nTo make your product noteworthy, you make it extreme and only allow posts of 5 or less characters.\nAny posts of more than 5 characters should be truncated to 5.\n\nTo allow your users to express themselves fully, you allow Emoji and other Unicod",
+      "topics": [
+        "runes"
+      ]
+    },
+    {
+      "slug": "nucleotide-count",
+      "name": "Nucleotide Count",
+      "description": "# Instructions\n\nEach of us inherits from our biological parents a set of chemical instructions known as DNA that influence how our bodies are constructed.\nAll known life depends on DNA!\n\n> Note: You do not need to understand anything about nucleotides or DNA to complete this exercise.\n\nDNA is a long chain of other chemicals and the most important are the four nucleotides, adenine, cytosine, guanine and thymine.\nA single DNA chain can contain billions of these four nucleotides and the order in wh",
+      "topics": [
+        "maps",
+        "parsing",
+        "strings"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "description": "# Instructions\n\nYour task is to figure out if a sentence is a pangram.\n\nA pangram is a sentence using every letter of the alphabet at least once.\nIt is case insensitive, so it doesn't matter if a letter is lower-case (e.g. `k`) or upper-case (e.g. `K`).\n\nFor this exercise, a sentence is a pangram if it contains each of the 26 letters in the English alphabet.\n",
+      "topics": [
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": []
+    }
+  ],
+  "php": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "description": "# Instructions\n\nThe classical introductory exercise.\nJust say \"Hello, World!\".\n\n[\"Hello, World!\"][hello-world] is the traditional first program for beginning programming in a new language or environment.\n\nThe objectives are simple:\n\n- Modify the provided code so that it produces the string \"Hello, World!\".\n- Run the test suite and make sure that it succeeds.\n- Submit your solution and check it at the website.\n\nIf everything goes well, you will be ready to fetch your first real exercise.\n\n[hello-",
+      "topics": [
+        "optional_values",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "description": "# Instructions\n\nYour task is to reverse a given string.\n\nSome examples:\n\n- Turn `\"stressed\"` into `\"desserts\"`.\n- Turn `\"strops\"` into `\"sports\"`.\n- Turn `\"racecar\"` into `\"racecar\"`.\n",
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": []
+    },
+    {
+      "slug": "line-up",
+      "name": "Line up",
+      "description": "# Instructions\n\nGiven a name and a number, your task is to produce a sentence using that name and that number as an [ordinal numeral][ordinal-numeral].\nYaʻqūb expects to use numbers from 1 up to 999.\n\nRules:\n\n- Numbers ending in 1 (unless ending in 11) → `\"st\"`\n- Numbers ending in 2 (unless ending in 12) → `\"nd\"`\n- Numbers ending in 3 (unless ending in 13) → `\"rd\"`\n- All other numbers → `\"th\"`\n\nExamples:\n\n- `\"Mary\", 1` → `\"Mary, you are the 1st customer we serve today. Thank you!\"`\n- `\"John\", 12",
+      "topics": []
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "description": "# Instructions\n\nCalculate the Hamming distance between two DNA strands.\n\nWe read DNA using the letters C, A, G and T.\nTwo strands might look like this:\n\n    GAGCCTACTAACGGGAT\n    CATCGTAATGACGGCCT\n    ^ ^ ^  ^ ^    ^^\n\nThey have 7 differences, and therefore the Hamming distance is 7.\n\n## Implementation notes\n\nThe Hamming distance is only defined for sequences of equal length, so an attempt to calculate it between sequences of different lengths should not work.\n",
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know two things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n\nTo get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\nEach band has a position and a numeric value.\n\nThe first 2 b",
+      "topics": []
+    },
+    {
+      "slug": "proverb",
+      "name": "Proverb",
+      "description": "# Instructions\n\nFor want of a horseshoe nail, a kingdom was lost, or so the saying goes.\n\nGiven a list of inputs, generate the relevant proverb. For example, given the list `[\"nail\", \"shoe\", \"horse\", \"rider\", \"message\", \"battle\", \"kingdom\"]`, you will output the full text of this proverbial rhyme:\n\n```text\nFor want of a nail the shoe was lost.\nFor want of a shoe the horse was lost.\nFor want of a horse the rider was lost.\nFor want of a rider the message was lost.\nFor want of a message the battle ",
+      "topics": []
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "description": "# Instructions\n\nYour task is to determine the date and time one gigasecond after a certain date.\n\nA gigasecond is one thousand million seconds.\nThat is a one with nine zeros after it.\n\nIf you were born on _January 24th, 2015 at 22:00 (10:00:00pm)_, then you would be a gigasecond old on _October 2nd, 2046 at 23:46:40 (11:46:40pm)_.\n",
+      "topics": [
+        "dates"
+      ]
+    },
+    {
+      "slug": "tournament",
+      "name": "Tournament",
+      "description": "# Instructions\n\nTally the results of a small football competition.\n\nBased on an input file containing which team played against which and what the\noutcome was, create a file with a table like this:\n\n```text\nTeam                           | MP |  W |  D |  L |  P\nDevastating Donkeys            |  3 |  2 |  1 |  0 |  7\nAllegoric Alaskans             |  3 |  2 |  0 |  1 |  6\nBlithering Badgers             |  3 |  1 |  0 |  2 |  3\nCourageous Californians        |  3 |  0 |  1 |  2 |  1\n```\n\nWhat do ",
+      "topics": [
+        "parsing",
+        "strings"
+      ]
+    },
+    {
+      "slug": "simple-cipher",
+      "name": "Simple Cipher",
+      "description": "# Description\n\nCreate an implementation of the [Vigenère cipher][wiki].\nThe Vigenère cipher is a simple substitution cipher.\n\n## Cipher terminology\n\nA cipher is an algorithm used to encrypt, or encode, a string.\nThe unencrypted string is called the _plaintext_ and the encrypted string is called the _ciphertext_.\nConverting plaintext to ciphertext is called _encoding_ while the reverse is called _decoding_.\n\nIn a _substitution cipher_, each plaintext letter is replaced with a ciphertext letter wh",
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "randomness",
+        "strings",
+        "text_formatting",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "high-scores",
+      "name": "High Scores",
+      "description": "# Instructions\n\nManage a game player's High Score list.\n\nYour task is to build a high-score component of the classic Frogger game, one of the highest selling and most addictive games of all time, and a classic of the arcade era.\nYour task is to write methods that return the highest score from the list, the last added score and the three highest scores.\n",
+      "topics": [
+        "arrays"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "description": "# Instructions\n\nYour task is to determine what Bob will reply to someone when they say something to him or ask him a question.\n\nBob only ever answers one of five things:\n\n- **\"Sure.\"**\n  This is his response if you ask him a question, such as \"How are you?\"\n  The convention used for questions is that it ends with a question mark.\n- **\"Whoa, chill out!\"**\n  This is his answer if you YELL AT HIM.\n  The convention used for yelling is ALL CAPITAL LETTERS.\n- **\"Calm down, I know what I'm doing!\"**\n  ",
+      "topics": [
+        "control_flow_if_else_statements",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "description": "# Instructions\n\nYour task is to determine the RNA complement of a given DNA sequence.\n\nBoth DNA and RNA strands are a sequence of nucleotides.\n\nThe four nucleotides found in DNA are adenine (**A**), cytosine (**C**), guanine (**G**), and thymine (**T**).\n\nThe four nucleotides found in RNA are adenine (**A**), cytosine (**C**), guanine (**G**), and uracil (**U**).\n\nGiven a DNA strand, its transcribed RNA strand is formed by replacing each nucleotide with its complement:\n\n- `G` -> `C`\n- `C` -> `G`",
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "luhn",
+      "name": "Luhn",
+      "description": "# Instructions\n\nDetermine whether a number is valid according to the [Luhn formula][luhn].\n\nThe number will be provided as a string.\n\n## Validating a number\n\nStrings of length 1 or less are not valid.\nSpaces are allowed in the input, but they should be stripped before checking.\nAll other non-digit characters are disallowed.\n\n## Examples\n\n### Valid credit card number\n\nThe number to be checked is `4539 3195 0343 6467`.\n\nThe first step of the Luhn algorithm is to start at the end of the number and ",
+      "topics": []
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "description": "# Instructions\n\nDetermine if a word or phrase is an isogram.\n\nAn isogram (also known as a \"non-pattern word\") is a word or phrase without a repeating letter, however spaces and hyphens are allowed to appear multiple times.\n\nExamples of isograms:\n\n- lumberjacks\n- background\n- downstream\n- six-year-old\n\nThe word _isograms_, however, is not an isogram, because the s repeats.\n",
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "description": "# Instructions\n\nIf you want to build something using a Raspberry Pi, you'll probably use _resistors_.\nFor this exercise, you need to know only three things about them:\n\n- Each resistor has a resistance value.\n- Resistors are small - so small in fact that if you printed the resistance value on them, it would be hard to read.\n  To get around this problem, manufacturers print color-coded bands onto the resistors to denote their resistance values.\n- Each band acts as a digit of a number.\n  For examp",
+      "topics": []
+    },
+    {
+      "slug": "robot-name",
+      "name": "Robot Name",
+      "description": "# Instructions\n\nManage robot factory settings.\n\nWhen a robot comes off the factory floor, it has no name.\n\nThe first time you turn on a robot, a random name is generated in the format\nof two uppercase letters followed by three digits, such as RX837 or BC811.\n\nEvery once in a while we need to reset a robot to its factory settings,\nwhich means that its name gets wiped. The next time you ask, that robot will\nrespond with a new random name.\n\nThe names must be random: they should not follow a predict",
+      "topics": [
+        "classes",
+        "randomness",
+        "strings"
+      ]
+    },
+    {
+      "slug": "twelve-days",
+      "name": "Twelve Days",
+      "description": "# Instructions\n\nYour task in this exercise is to write code that returns the lyrics of the song: \"The Twelve Days of Christmas.\"\n\n\"The Twelve Days of Christmas\" is a common English Christmas carol. Each subsequent verse of the song builds on the previous verse.\n\nThe lyrics your code returns should exactly match the full song text shown below.\n\n```text\nOn the first day of Christmas my true love gave to me: a Partridge in a Pear Tree.\n\nOn the second day of Christmas my true love gave to me: two Tu",
+      "topics": []
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "description": "# Instructions\n\nFind the difference between the square of the sum and the sum of the squares of the first N natural numbers.\n\nThe square of the sum of the first ten natural numbers is\n(1 + 2 + ... + 10)² = 55² = 3025.\n\nThe sum of the squares of the first ten natural numbers is\n1² + 2² + ... + 10² = 385.\n\nHence the difference between the square of the sum of the first ten natural numbers and the sum of the squares of the first ten natural numbers is 3025 - 385 = 2640.\n\nYou are not expected to dis",
+      "topics": [
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "description": "# Instructions\n\nGiven students' names along with the grade they are in, create a roster for the school.\n\nIn the end, you should be able to:\n\n- Add a student's name to the roster for a grade:\n  - \"Add Jim to grade 2.\"\n  - \"OK.\"\n- Get a list of all students enrolled in a grade:\n  - \"Which students are in grade 2?\"\n  - \"We've only got Jim right now.\"\n- Get a sorted list of all students in all grades.\n  Grades should be sorted as 1, 2, 3, etc., and students within a grade should be sorted alphabetic",
+      "topics": [
+        "arrays"
+      ]
+    }
+  ]
+}

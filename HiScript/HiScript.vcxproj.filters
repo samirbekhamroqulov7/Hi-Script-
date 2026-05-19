@@ -1,0 +1,379 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Forms">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000001}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Models">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000003}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controls">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000004}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Services">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000005}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Localization">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Util">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000007}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Content">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000008}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Sounds">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000009}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000010}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="MiniGames">
+      <UniqueIdentifier>{1c7a5b00-0001-4000-8000-000000000011}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Controls\AchievementToast.cpp" />
+    <ClCompile Include="Controls\AvatarSelector.cpp" />
+    <ClCompile Include="Controls\CodeEditor.cpp" />
+    <ClCompile Include="Controls\MatrixBackground.cpp" />
+    <ClCompile Include="Controls\NeonButton.cpp" />
+    <ClCompile Include="Controls\NeonProgressBar.cpp" />
+    <ClCompile Include="Controls\XPBar.cpp" />
+    <ClCompile Include="Data\ContentLoader.cpp" />
+    <ClCompile Include="Data\DatabaseManager.cpp" />
+    <ClCompile Include="Data\LeaderboardManager.cpp" />
+    <ClCompile Include="Data\PlayerProgress.cpp" />
+    <ClCompile Include="Models\Achievement.cpp" />
+    <ClCompile Include="Models\Chapter.cpp" />
+    <ClCompile Include="Models\Language.cpp" />
+    <ClCompile Include="Models\LeaderboardEntry.cpp" />
+    <ClCompile Include="Models\Lesson.cpp" />
+    <ClCompile Include="Models\Player.cpp" />
+    <ClCompile Include="Models\PracticeTask.cpp" />
+    <ClCompile Include="Models\Quiz.cpp" />
+    <ClCompile Include="Services\CodeValidator.cpp" />
+    <ClCompile Include="Services\SoundService.cpp" />
+    <ClCompile Include="Services\TimerService.cpp" />
+    <ClCompile Include="Services\YouTubeService.cpp" />
+    <ClCompile Include="Services\AiTutorService.cpp" />
+    <ClCompile Include="Services\AuthService.cpp" />
+    <ClCompile Include="Services\CloudSyncService.cpp" />
+    <ClCompile Include="Data\StreakManager.cpp" />
+    <ClCompile Include="Data\DailyChallengeService.cpp" />
+    <ClCompile Include="Core\Utilities\PerformanceMonitor.cpp" />
+    <ClCompile Include="Core\Animation\Easing.cpp" />
+    <ClCompile Include="Core\Animation\AnimationEngine.cpp" />
+    <ClCompile Include="Core\Animation\Timeline.cpp" />
+    <ClCompile Include="Core\Animation\AnimationPresets.cpp" />
+    <ClCompile Include="Core\Effects\BlurEffect.cpp" />
+    <ClCompile Include="Core\Effects\GlowEffect.cpp" />
+    <ClCompile Include="Core\Effects\GlassMorphism.cpp" />
+    <ClCompile Include="Core\Effects\RippleEffect.cpp" />
+    <ClCompile Include="Core\Effects\ParticleSystem.cpp" />
+    <ClCompile Include="Controls\Modern\GlassPanel.cpp" />
+    <ClCompile Include="Controls\Modern\ModernButton.cpp" />
+    <ClCompile Include="Controls\Modern\FluidCard.cpp" />
+    <ClCompile Include="Controls\Modern\ModernTextBox.cpp" />
+    <ClCompile Include="Controls\Modern\AnimatedProgressBar.cpp" />
+    <ClCompile Include="Controls\Modern\ToastNotification.cpp" />
+    <ClCompile Include="Controls\Modern\ParticleBackground.cpp" />
+    <ClCompile Include="Controls\Modern\ModernTooltip.cpp" />
+    <ClCompile Include="Controls\Modern\ModernModal.cpp" />
+    <ClCompile Include="Controls\Modern\ModernDropdown.cpp" />
+    <ClCompile Include="Controls\Modern\LoadingSkeleton.cpp" />
+    <ClCompile Include="Controls\Modern\AnimatedCounter.cpp" />
+    <ClCompile Include="Theme.cpp" />
+    <ClCompile Include="Engine\GameCore.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="Util\JsonReader.cpp" />
+    <ClCompile Include="Localization\LocalizationManager.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Controls\AchievementToast.h" />
+    <ClInclude Include="Controls\AvatarSelector.h" />
+    <ClInclude Include="Controls\CodeEditor.h" />
+    <ClInclude Include="Controls\MatrixBackground.h" />
+    <ClInclude Include="Controls\NeonButton.h" />
+    <ClInclude Include="Controls\NeonProgressBar.h" />
+    <ClInclude Include="Controls\XPBar.h" />
+    <ClInclude Include="Data\ContentLoader.h" />
+    <ClInclude Include="Data\DatabaseManager.h" />
+    <ClInclude Include="Data\LeaderboardManager.h" />
+    <ClInclude Include="Data\PlayerProgress.h" />
+    <ClInclude Include="Forms\AchievementsForm.h" />
+    <ClInclude Include="Forms\ChapterMapForm.h" />
+    <ClInclude Include="Forms\LanguageSelectForm.h" />
+    <ClInclude Include="Forms\LeaderboardForm.h" />
+    <ClInclude Include="Forms\LessonForm.h" />
+    <ClInclude Include="Forms\MainMenuForm.h" />
+    <ClInclude Include="Forms\MiniGamesForm.h" />
+    <ClInclude Include="Forms\PracticeForm.h" />
+    <ClInclude Include="Forms\ProfileForm.h" />
+    <ClInclude Include="Forms\QuizForm.h" />
+    <ClInclude Include="Forms\ResultsForm.h" />
+    <ClInclude Include="Forms\SettingsForm.h" />
+    <ClInclude Include="Forms\SplashForm.h" />
+    <ClInclude Include="Forms\VideoForm.h" />
+    <ClInclude Include="Forms\DailyChallengeForm.h" />
+    <ClInclude Include="Forms\AiTutorForm.h" />
+    <ClInclude Include="Forms\LoginForm.h" />
+    <ClInclude Include="Localization\LocalizationManager.h" />
+    <ClInclude Include="Models\Achievement.h" />
+    <ClInclude Include="Models\Chapter.h" />
+    <ClInclude Include="Models\Language.h" />
+    <ClInclude Include="Models\LeaderboardEntry.h" />
+    <ClInclude Include="Models\Lesson.h" />
+    <ClInclude Include="Models\Player.h" />
+    <ClInclude Include="Models\PracticeTask.h" />
+    <ClInclude Include="Models\Quiz.h" />
+    <ClInclude Include="Services\CodeValidator.h" />
+    <ClInclude Include="Services\SoundService.h" />
+    <ClInclude Include="Services\TheoryService.h" />
+    <ClInclude Include="Services\TimerService.h" />
+    <ClInclude Include="Services\YouTubeService.h" />
+    <ClInclude Include="Services\AiTutorService.h" />
+    <ClInclude Include="Services\AuthService.h" />
+    <ClInclude Include="Services\CloudSyncService.h" />
+    <ClInclude Include="Data\StreakManager.h" />
+    <ClInclude Include="Data\DailyChallengeService.h" />
+    <ClInclude Include="Models\AiMessage.h" />
+    <ClInclude Include="Models\CloudUser.h" />
+    <ClInclude Include="Models\DailyChallenge.h" />
+    <ClInclude Include="Models\StreakState.h" />
+    <ClInclude Include="Core\Utilities\MathUtils.h" />
+    <ClInclude Include="Core\Utilities\ColorUtils.h" />
+    <ClInclude Include="Core\Utilities\PerformanceMonitor.h" />
+    <ClInclude Include="Core\Animation\Easing.h" />
+    <ClInclude Include="Core\Animation\AnimationEngine.h" />
+    <ClInclude Include="Core\Animation\Timeline.h" />
+    <ClInclude Include="Core\Animation\AnimationPresets.h" />
+    <ClInclude Include="Core\Effects\BlurEffect.h" />
+    <ClInclude Include="Core\Effects\GlowEffect.h" />
+    <ClInclude Include="Core\Effects\GlassMorphism.h" />
+    <ClInclude Include="Core\Effects\RippleEffect.h" />
+    <ClInclude Include="Core\Effects\ParticleSystem.h" />
+    <ClInclude Include="Controls\Modern\GlassPanel.h" />
+    <ClInclude Include="Controls\Modern\ModernButton.h" />
+    <ClInclude Include="Controls\Modern\FluidCard.h" />
+    <ClInclude Include="Controls\Modern\ModernTextBox.h" />
+    <ClInclude Include="Controls\Modern\AnimatedProgressBar.h" />
+    <ClInclude Include="Controls\Modern\ToastNotification.h" />
+    <ClInclude Include="Controls\Modern\ParticleBackground.h" />
+    <ClInclude Include="Controls\Modern\ModernTooltip.h" />
+    <ClInclude Include="Controls\Modern\ModernModal.h" />
+    <ClInclude Include="Controls\Modern\ModernDropdown.h" />
+    <ClInclude Include="Controls\Modern\LoadingSkeleton.h" />
+    <ClInclude Include="Controls\Modern\AnimatedCounter.h" />
+    <ClInclude Include="Theme.h" />
+    <ClInclude Include="AppIcon.h" />
+    <ClInclude Include="Util\JsonReader.h" />
+    <ClInclude Include="Forms\EditProfileForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\GameForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\LevelSelectForm.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Forms\GameRenderPanel.h">
+      <Filter>Forms</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine\GameCore.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine\HRMEngine.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine\Instruction.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Engine\Level.h">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniGames\BinaryMaster\BinaryForm.h">
+      <Filter>MiniGames</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniGames\BinaryMaster\BinaryLogic.h">
+      <Filter>MiniGames</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniGames\RobotInterpreter\RobotForm.h">
+      <Filter>MiniGames</Filter>
+    </ClInclude>
+    <ClInclude Include="MiniGames\RobotInterpreter\RobotLogic.h">
+      <Filter>MiniGames</Filter>
+    </ClInclude>
+    <ClInclude Include="Controls\AvatarViewHelper.h" />
+    <ClInclude Include="resource.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Content\achievements.xml" />
+    <None Include="Content\lessons_cpp.xml" />
+    <None Include="Content\lessons_python.xml" />
+    <None Include="Content\lessons_java.xml" />
+    <None Include="Content\lessons_javascript.xml" />
+    <None Include="Content\lessons_typescript.xml" />
+    <None Include="Content\lessons_swift.xml" />
+    <None Include="Content\lessons_kotlin.xml" />
+    <None Include="Content\lessons_flutter.xml" />
+    <None Include="Content\lessons_go.xml" />
+    <None Include="Content\lessons_php.xml" />
+    <None Include="app.config" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Content\*\lessons_*.xml" />
+    <None Include="Sounds\Music\*.mp3" />
+    <None Include="Sounds\Music\*.mp3" />
+    <None Include="Sounds\Music\*.mp3" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Resource.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="icon1.ico" />
+    <Image Include="D:\Windows\Загрузки\images-removebg-preview.png" />
+  </ItemGroup>
+</Project>

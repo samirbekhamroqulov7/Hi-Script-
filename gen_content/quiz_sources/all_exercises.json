@@ -1,0 +1,2661 @@
+{
+  "python": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": [
+        "bools"
+      ]
+    },
+    {
+      "slug": "triangle",
+      "name": "Triangle",
+      "difficulty": 1,
+      "topics": [
+        "bools"
+      ]
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "difficulty": 1,
+      "topics": [
+        "numbers"
+      ]
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "difficulty": 1,
+      "topics": [
+        "numbers"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "difficulty": 1,
+      "topics": [
+        "numbers"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 1,
+      "topics": [
+        "conditionals"
+      ]
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "difficulty": 1,
+      "topics": [
+        "conditionals"
+      ]
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "difficulty": 1,
+      "topics": [
+        "comparisons"
+      ]
+    },
+    {
+      "slug": "perfect-numbers",
+      "name": "Perfect Numbers",
+      "difficulty": 1,
+      "topics": [
+        "comparisons"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 1,
+      "topics": [
+        "sequences"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "isbn-verifier",
+      "name": "ISBN Verifier",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "rotational-cipher",
+      "name": "Rotational Cipher",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 1,
+      "topics": [
+        "string-methods"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 1,
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "difficulty": 1,
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "difficulty": 1,
+      "topics": [
+        "list-methods"
+      ]
+    },
+    {
+      "slug": "resistor-color-expert",
+      "name": "Resistor Color Expert",
+      "difficulty": 1,
+      "topics": [
+        "list-methods"
+      ]
+    },
+    {
+      "slug": "secret-handshake",
+      "name": "Secret Handshake",
+      "difficulty": 1,
+      "topics": [
+        "list-methods"
+      ]
+    },
+    {
+      "slug": "anagram",
+      "name": "Anagram",
+      "difficulty": 1,
+      "topics": [
+        "list-methods"
+      ]
+    },
+    {
+      "slug": "house",
+      "name": "House",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "binary-search",
+      "name": "Binary Search",
+      "difficulty": 1,
+      "topics": [
+        "loops"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 1,
+      "topics": [
+        "generator-expressions",
+        "raising-and-handling-errors",
+        "sequences"
+      ]
+    },
+    {
+      "slug": "flatten-array",
+      "name": "Flatten Array",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "line-up",
+      "name": "Line Up",
+      "difficulty": 1,
+      "topics": [
+        "string-formatting"
+      ]
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "list-ops",
+      "name": "List Ops",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "etl",
+      "name": "ETL",
+      "difficulty": 1,
+      "topics": [
+        "dicts"
+      ]
+    }
+  ],
+  "javascript": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 1,
+      "topics": [
+        "arrays",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "difficulty": 2,
+      "topics": [
+        "strings",
+        "arrays"
+      ]
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 1,
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "slug": "line-up",
+      "name": "Line Up",
+      "difficulty": 1,
+      "topics": [
+        "numbers",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 2,
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "difficulty": 2,
+      "topics": [
+        "floating_point_numbers"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "difficulty": 2,
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "lists",
+        "maps",
+        "searching",
+        "strings"
+      ]
+    },
+    {
+      "slug": "matrix",
+      "name": "Matrix",
+      "difficulty": 3,
+      "topics": [
+        "arrays",
+        "conditionals",
+        "loops",
+        "matrices",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 4,
+      "topics": [
+        "conditionals",
+        "pattern_recognition",
+        "polymorphism",
+        "regular_expressions",
+        "strings"
+      ]
+    },
+    {
+      "slug": "book-store",
+      "name": "Book Store",
+      "difficulty": 5,
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "lists",
+        "sorting"
+      ]
+    },
+    {
+      "slug": "pascals-triangle",
+      "name": "Pascal's Triangle",
+      "difficulty": 4,
+      "topics": [
+        "conditionals",
+        "loops",
+        "math",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "split-second-stopwatch",
+      "name": "Split Second Stopwatch",
+      "difficulty": 4,
+      "topics": []
+    },
+    {
+      "slug": "linked-list",
+      "name": "Linked List",
+      "difficulty": 5,
+      "topics": [
+        "algorithms",
+        "arrays",
+        "conditionals",
+        "data_structures",
+        "loops",
+        "lists",
+        "optional_values"
+      ]
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "difficulty": 5,
+      "topics": [
+        "arrays",
+        "maps",
+        "sorting"
+      ]
+    },
+    {
+      "slug": "list-ops",
+      "name": "List Ops",
+      "difficulty": 6,
+      "topics": [
+        "data_structures",
+        "loops",
+        "lists",
+        "recursion"
+      ]
+    },
+    {
+      "slug": "robot-name",
+      "name": "Robot Name",
+      "difficulty": 6,
+      "topics": [
+        "conditionals",
+        "exception_handling",
+        "randomness",
+        "regular_expressions",
+        "sets"
+      ]
+    },
+    {
+      "slug": "simple-cipher",
+      "name": "Simple Cipher",
+      "difficulty": 6,
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "randomness",
+        "strings",
+        "text_formatting",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "wordy",
+      "name": "Wordy",
+      "difficulty": 7,
+      "topics": [
+        "conditionals",
+        "loops",
+        "exception_handling",
+        "parsing",
+        "pattern_recognition",
+        "regular_expressions",
+        "strings"
+      ]
+    },
+    {
+      "slug": "secret-handshake",
+      "name": "Secret Handshake",
+      "difficulty": 6,
+      "topics": [
+        "algorithms",
+        "arrays",
+        "bitwise_operations",
+        "conditionals",
+        "loops",
+        "games"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": [
+        "booleans",
+        "integers",
+        "logic"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 2,
+      "topics": [
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "difficulty": 3,
+      "topics": [
+        "conditionals",
+        "loops",
+        "exception_handling",
+        "integers",
+        "math",
+        "recursion"
+      ]
+    },
+    {
+      "slug": "triangle",
+      "name": "Triangle",
+      "difficulty": 3,
+      "topics": [
+        "conditionals",
+        "loops",
+        "exception_handling",
+        "integers"
+      ]
+    },
+    {
+      "slug": "camicia",
+      "name": "Camicia",
+      "difficulty": 5,
+      "topics": []
+    },
+    {
+      "slug": "clock",
+      "name": "Clock",
+      "difficulty": 5,
+      "topics": [
+        "dates",
+        "globalization",
+        "time"
+      ]
+    },
+    {
+      "slug": "meetup",
+      "name": "Meetup",
+      "difficulty": 7,
+      "topics": [
+        "conditionals",
+        "loops",
+        "dates",
+        "equality",
+        "exception_handling",
+        "time"
+      ]
+    },
+    {
+      "slug": "etl",
+      "name": "ETL",
+      "difficulty": 2,
+      "topics": [
+        "loops",
+        "integers",
+        "maps",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "loops",
+        "equality",
+        "strings"
+      ]
+    }
+  ],
+  "java": [
+    {
+      "slug": "accumulate",
+      "name": "Accumulate",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "binary",
+      "name": "Binary",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "hexadecimal",
+      "name": "Hexadecimal",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "octal",
+      "name": "Octal",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "strain",
+      "name": "Strain",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "trinary",
+      "name": "Trinary",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "dnd-character",
+      "name": "D&D Character",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "dot-dsl",
+      "name": "DOT DSL",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "high-scores",
+      "name": "High Scores",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "acronym",
+      "name": "Acronym",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "micro-blog",
+      "name": "Micro Blog",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "perfect-numbers",
+      "name": "Perfect Numbers",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "eliuds-eggs",
+      "name": "Eliud's Eggs",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "protein-translation",
+      "name": "Protein Translation",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "difficulty": 3,
+      "topics": []
+    }
+  ],
+  "cpp": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "logic"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 2,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "difficulty": 1,
+      "topics": [
+        "functions"
+      ]
+    },
+    {
+      "slug": "triangle",
+      "name": "Triangle",
+      "difficulty": 3,
+      "topics": [
+        "conditionals"
+      ]
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "difficulty": 2,
+      "topics": [
+        "bitwise_operations"
+      ]
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "difficulty": 2,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "difficulty": 2,
+      "topics": [
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two-Fer",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "difficulty": 3,
+      "topics": [
+        "arrays",
+        "parsing"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 3,
+      "topics": [
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "nucleotide-count",
+      "name": "Nucleotide Count",
+      "difficulty": 3,
+      "topics": [
+        "parsing",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 3,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "difficulty": 2,
+      "topics": [
+        "functions",
+        "math"
+      ]
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 3,
+      "topics": [
+        "loops",
+        "math"
+      ]
+    },
+    {
+      "slug": "nth-prime",
+      "name": "Nth Prime",
+      "difficulty": 5,
+      "topics": [
+        "math"
+      ]
+    },
+    {
+      "slug": "queen-attack",
+      "name": "Queen Attack",
+      "difficulty": 5,
+      "topics": [
+        "logic",
+        "loops"
+      ]
+    },
+    {
+      "slug": "sieve",
+      "name": "Sieve",
+      "difficulty": 5,
+      "topics": [
+        "loops",
+        "math"
+      ]
+    },
+    {
+      "slug": "say",
+      "name": "Say",
+      "difficulty": 10,
+      "topics": [
+        "logic",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 2,
+      "topics": [
+        "dates",
+        "interfaces"
+      ]
+    },
+    {
+      "slug": "secret-handshake",
+      "name": "Secret Handshake",
+      "difficulty": 2,
+      "topics": [
+        "arrays",
+        "bitwise_operations"
+      ]
+    },
+    {
+      "slug": "allergies",
+      "name": "Allergies",
+      "difficulty": 3,
+      "topics": [
+        "bitwise_operations",
+        "filtering"
+      ]
+    },
+    {
+      "slug": "protein-translation",
+      "name": "Protein Translation",
+      "difficulty": 3,
+      "topics": [
+        "filtering",
+        "maps",
+        "sequences"
+      ]
+    },
+    {
+      "slug": "sum-of-multiples",
+      "name": "Sum of Multiples",
+      "difficulty": 3,
+      "topics": [
+        "math"
+      ]
+    },
+    {
+      "slug": "prime-factors",
+      "name": "Prime Factors",
+      "difficulty": 5,
+      "topics": [
+        "loops",
+        "math"
+      ]
+    },
+    {
+      "slug": "robot-name",
+      "name": "Robot Name",
+      "difficulty": 5,
+      "topics": [
+        "randomness",
+        "strings"
+      ]
+    },
+    {
+      "slug": "clock",
+      "name": "Clock",
+      "difficulty": 5,
+      "topics": [
+        "classes",
+        "time"
+      ]
+    },
+    {
+      "slug": "meetup",
+      "name": "Meetup",
+      "difficulty": 5,
+      "topics": [
+        "functions",
+        "interfaces"
+      ]
+    },
+    {
+      "slug": "beer-song",
+      "name": "Beer Song",
+      "difficulty": 7,
+      "topics": [
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "atbash-cipher",
+      "name": "Atbash Cipher",
+      "difficulty": 3,
+      "topics": [
+        "algorithms",
+        "strings"
+      ]
+    }
+  ],
+  "go": [
+    {
+      "slug": "accumulate",
+      "name": "Accumulate",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "binary",
+      "name": "Binary",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "counter",
+      "name": "Counter",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "hexadecimal",
+      "name": "Hexadecimal",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "octal",
+      "name": "Octal",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "trinary",
+      "name": "Trinary",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "strings"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "control_flow_loops",
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "math"
+      ]
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 2,
+      "topics": [
+        "algorithms",
+        "math"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 2,
+      "topics": [
+        "equality",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "difficulty": 2,
+      "topics": [
+        "sequences",
+        "strings"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 2,
+      "topics": [
+        "booleans",
+        "conditionals",
+        "integers",
+        "logic"
+      ]
+    },
+    {
+      "slug": "luhn",
+      "name": "Luhn",
+      "difficulty": 2,
+      "topics": [
+        "algorithms",
+        "integers",
+        "strings"
+      ]
+    },
+    {
+      "slug": "micro-blog",
+      "name": "Micro Blog",
+      "difficulty": 2,
+      "topics": [
+        "runes"
+      ]
+    },
+    {
+      "slug": "nucleotide-count",
+      "name": "Nucleotide Count",
+      "difficulty": 2,
+      "topics": [
+        "maps",
+        "parsing",
+        "strings"
+      ]
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "difficulty": 2,
+      "topics": [
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 2,
+      "topics": [
+        "sequences",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 2,
+      "topics": [
+        "maps",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "scrabble-score",
+      "name": "Scrabble Score",
+      "difficulty": 2,
+      "topics": [
+        "loops",
+        "maps",
+        "strings"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "difficulty": 2,
+      "topics": [
+        "floating_point_numbers",
+        "if_else_statements"
+      ]
+    },
+    {
+      "slug": "acronym",
+      "name": "Acronym",
+      "difficulty": 3,
+      "topics": [
+        "regular_expressions",
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "anagram",
+      "name": "Anagram",
+      "difficulty": 3,
+      "topics": [
+        "filtering",
+        "parsing",
+        "sorting",
+        "strings"
+      ]
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "difficulty": 3,
+      "topics": [
+        "algorithms",
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "atbash-cipher",
+      "name": "Atbash Cipher",
+      "difficulty": 3,
+      "topics": [
+        "algorithms",
+        "cryptography",
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "beer-song",
+      "name": "Beer Song",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 3,
+      "topics": [
+        "conditionals",
+        "strings"
+      ]
+    }
+  ],
+  "php": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "line-up",
+      "name": "Line up",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 2,
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "proverb",
+      "name": "Proverb",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 2,
+      "topics": [
+        "dates"
+      ]
+    },
+    {
+      "slug": "tournament",
+      "name": "Tournament",
+      "difficulty": 3,
+      "topics": [
+        "parsing",
+        "strings"
+      ]
+    },
+    {
+      "slug": "simple-cipher",
+      "name": "Simple Cipher",
+      "difficulty": 6,
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "randomness",
+        "strings",
+        "text_formatting",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "high-scores",
+      "name": "High Scores",
+      "difficulty": 2,
+      "topics": [
+        "arrays"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 4,
+      "topics": [
+        "control_flow_if_else_statements",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 3,
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "luhn",
+      "name": "Luhn",
+      "difficulty": 4,
+      "topics": []
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "difficulty": 4,
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "robot-name",
+      "name": "Robot Name",
+      "difficulty": 3,
+      "topics": [
+        "classes",
+        "randomness",
+        "strings"
+      ]
+    },
+    {
+      "slug": "twelve-days",
+      "name": "Twelve Days",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 2,
+      "topics": [
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "difficulty": 6,
+      "topics": [
+        "arrays"
+      ]
+    },
+    {
+      "slug": "robot-simulator",
+      "name": "Robot Simulator",
+      "difficulty": 5,
+      "topics": [
+        "oop"
+      ]
+    },
+    {
+      "slug": "run-length-encoding",
+      "name": "Run-Length Encoding",
+      "difficulty": 5,
+      "topics": [
+        "algorithms",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "largest-series-product",
+      "name": "Largest Series Product",
+      "difficulty": 5,
+      "topics": [
+        "integers",
+        "math",
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "accumulate",
+      "name": "Accumulate",
+      "difficulty": 1,
+      "topics": [
+        "extension_methods",
+        "sequences",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "acronym",
+      "name": "Acronym",
+      "difficulty": 1,
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "all-your-base",
+      "name": "All Your Base",
+      "difficulty": 1,
+      "topics": [
+        "math"
+      ]
+    },
+    {
+      "slug": "anagram",
+      "name": "Anagram",
+      "difficulty": 1,
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "atbash-cipher",
+      "name": "Atbash Cipher",
+      "difficulty": 1,
+      "topics": [
+        "algorithms",
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "beer-song",
+      "name": "Beer Song",
+      "difficulty": 1,
+      "topics": [
+        "algorithms",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "binary",
+      "name": "Binary",
+      "difficulty": 1,
+      "topics": [
+        "math"
+      ]
+    }
+  ],
+  "kotlin": [
+    {
+      "slug": "accumulate",
+      "name": "Accumulate",
+      "difficulty": 1,
+      "topics": [
+        "lists"
+      ]
+    },
+    {
+      "slug": "binary",
+      "name": "Binary",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "hexadecimal",
+      "name": "Hexadecimal",
+      "difficulty": 1,
+      "topics": [
+        "string",
+        "integers"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 1,
+      "topics": [
+        "strings"
+      ]
+    },
+    {
+      "slug": "strain",
+      "name": "Strain",
+      "difficulty": 1,
+      "topics": [
+        "arrays",
+        "filtering"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 2,
+      "topics": [
+        "booleans",
+        "conditionals",
+        "strings"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "exception_handling",
+        "integers",
+        "math",
+        "recursion"
+      ]
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "difficulty": 2,
+      "topics": [
+        "pattern_matching",
+        "conditionals",
+        "math"
+      ]
+    },
+    {
+      "slug": "eliuds-eggs",
+      "name": "Eliud's Eggs",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "etl",
+      "name": "ETL",
+      "difficulty": 2,
+      "topics": [
+        "lists",
+        "maps",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "difficulty": 2,
+      "topics": [
+        "integers"
+      ]
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "loops",
+        "parsing",
+        "strings"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "integers"
+      ]
+    },
+    {
+      "slug": "nucleotide-count",
+      "name": "Nucleotide Count",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "exception_handling",
+        "integers",
+        "maps",
+        "parsing",
+        "searching",
+        "strings"
+      ]
+    },
+    {
+      "slug": "protein-translation",
+      "name": "Protein Translation",
+      "difficulty": 2,
+      "topics": [
+        "algorithms",
+        "lists",
+        "conditionals",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 2,
+      "topics": [
+        "loops",
+        "maps",
+        "strings"
+      ]
+    },
+    {
+      "slug": "sum-of-multiples",
+      "name": "Sum of Multiples",
+      "difficulty": 2,
+      "topics": [
+        "arrays",
+        "conditionals",
+        "integers",
+        "loops",
+        "math"
+      ]
+    },
+    {
+      "slug": "triangle",
+      "name": "Triangle",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "exception_handling",
+        "integers",
+        "recursion"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "strings"
+      ]
+    },
+    {
+      "slug": "acronym",
+      "name": "Acronym",
+      "difficulty": 3,
+      "topics": [
+        "loops",
+        "parsing",
+        "searching",
+        "strings"
+      ]
+    },
+    {
+      "slug": "allergies",
+      "name": "Allergies",
+      "difficulty": 3,
+      "topics": [
+        "booleans",
+        "conditionals",
+        "enumerations",
+        "integers",
+        "lists",
+        "loops"
+      ]
+    },
+    {
+      "slug": "anagram",
+      "name": "Anagram",
+      "difficulty": 3,
+      "topics": [
+        "arrays",
+        "conditionals",
+        "equality",
+        "lists",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "difficulty": 3,
+      "topics": [
+        "algorithms",
+        "loops",
+        "math"
+      ]
+    },
+    {
+      "slug": "binary-search",
+      "name": "Binary Search",
+      "difficulty": 3,
+      "topics": [
+        "arrays",
+        "generics",
+        "recursion",
+        "searching"
+      ]
+    },
+    {
+      "slug": "clock",
+      "name": "Clock",
+      "difficulty": 3,
+      "topics": [
+        "equality",
+        "integers",
+        "logic",
+        "object_oriented_programming",
+        "strings",
+        "time"
+      ]
+    },
+    {
+      "slug": "crypto-square",
+      "name": "Crypto Square",
+      "difficulty": 3,
+      "topics": [
+        "strings",
+        "text_formatting",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 3,
+      "topics": [
+        "integers",
+        "loops",
+        "math"
+      ]
+    },
+    {
+      "slug": "dnd-character",
+      "name": "D&D Character",
+      "difficulty": 3,
+      "topics": [
+        "integers",
+        "randomness"
+      ]
+    },
+    {
+      "slug": "flatten-array",
+      "name": "Flatten Array",
+      "difficulty": 3,
+      "topics": [
+        "stacks",
+        "strings"
+      ]
+    }
+  ],
+  "swift": [
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 1,
+      "topics": [
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 1,
+      "topics": [
+        "dates"
+      ]
+    },
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": [
+        "integers"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 1,
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "difficulty": 1,
+      "topics": [
+        "discriminated_unions",
+        "floating_point_numbers"
+      ]
+    },
+    {
+      "slug": "sum-of-multiples",
+      "name": "Sum of Multiples",
+      "difficulty": 1,
+      "topics": [
+        "lists",
+        "math",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "reverse-string",
+      "name": "Reverse String",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 1,
+      "topics": []
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 2,
+      "topics": [
+        "control_flow_if_else_statements",
+        "strings"
+      ]
+    },
+    {
+      "slug": "etl",
+      "name": "ETL",
+      "difficulty": 2,
+      "topics": [
+        "maps",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "difficulty": 2,
+      "topics": [
+        "maps",
+        "sorting"
+      ]
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "difficulty": 2,
+      "topics": [
+        "integers"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 2,
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "isogram",
+      "name": "Isogram",
+      "difficulty": 2,
+      "topics": [
+        "filtering",
+        "strings"
+      ]
+    },
+    {
+      "slug": "list-ops",
+      "name": "List Ops",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "filtering",
+        "functional_programming",
+        "lists",
+        "loops",
+        "searching",
+        "variables"
+      ]
+    },
+    {
+      "slug": "nucleotide-count",
+      "name": "Nucleotide Count",
+      "difficulty": 2,
+      "topics": [
+        "maps",
+        "strings"
+      ]
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "difficulty": 2,
+      "topics": [
+        "filtering",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "high-scores",
+      "name": "High Scores",
+      "difficulty": 2,
+      "topics": [
+        "arrays",
+        "stored-properties"
+      ]
+    },
+    {
+      "slug": "dnd-character",
+      "name": "D&D Character",
+      "difficulty": 2,
+      "topics": [
+        "randomness"
+      ]
+    },
+    {
+      "slug": "square-root",
+      "name": "Square Root",
+      "difficulty": 2,
+      "topics": [
+        "math",
+        "integers"
+      ]
+    },
+    {
+      "slug": "binary-search",
+      "name": "Binary Search",
+      "difficulty": 3,
+      "topics": [
+        "lists",
+        "searching"
+      ]
+    },
+    {
+      "slug": "circular-buffer",
+      "name": "Circular Buffer",
+      "difficulty": 3,
+      "topics": [
+        "arrays",
+        "control_flow_conditionals",
+        "control_flow_loops",
+        "data_structures",
+        "exception_handling",
+        "lists"
+      ]
+    },
+    {
+      "slug": "clock",
+      "name": "Clock",
+      "difficulty": 3,
+      "topics": [
+        "structural_equality",
+        "time"
+      ]
+    },
+    {
+      "slug": "collatz-conjecture",
+      "name": "Collatz Conjecture",
+      "difficulty": 3,
+      "topics": [
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "diamond",
+      "name": "Diamond",
+      "difficulty": 3,
+      "topics": [
+        "strings"
+      ]
+    }
+  ],
+  "typescript": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 1,
+      "topics": [
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "resistor-color",
+      "name": "Resistor Color",
+      "difficulty": 1,
+      "topics": [
+        "arrays",
+        "strings"
+      ]
+    },
+    {
+      "slug": "resistor-color-duo",
+      "name": "Resistor Color Duo",
+      "difficulty": 2,
+      "topics": [
+        "strings",
+        "arrays"
+      ]
+    },
+    {
+      "slug": "resistor-color-trio",
+      "name": "Resistor Color Trio",
+      "difficulty": 3,
+      "topics": [
+        "strings",
+        "arrays"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": [
+        "booleans",
+        "integers",
+        "logic"
+      ]
+    },
+    {
+      "slug": "line-up",
+      "name": "Line Up",
+      "difficulty": 1,
+      "topics": [
+        "numbers",
+        "strings"
+      ]
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 2,
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "difficulty": 2,
+      "topics": [
+        "classes",
+        "floating_point_numbers"
+      ]
+    },
+    {
+      "slug": "dnd-character",
+      "name": "D&D Character",
+      "difficulty": 2,
+      "topics": [
+        "classes"
+      ]
+    },
+    {
+      "slug": "darts",
+      "name": "Darts",
+      "difficulty": 3,
+      "topics": []
+    },
+    {
+      "slug": "pangram",
+      "name": "Pangram",
+      "difficulty": 3,
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "lists",
+        "maps",
+        "searching",
+        "strings"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 3,
+      "topics": [
+        "conditionals",
+        "pattern_recognition",
+        "polymorphism",
+        "regular_expressions",
+        "strings",
+        "unicode"
+      ]
+    },
+    {
+      "slug": "matrix",
+      "name": "Matrix",
+      "difficulty": 4,
+      "topics": [
+        "arrays",
+        "conditionals",
+        "loops",
+        "data_structures",
+        "matrices",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "robot-name",
+      "name": "Robot Name",
+      "difficulty": 4,
+      "topics": [
+        "conditionals",
+        "exception_handling",
+        "randomness",
+        "regular_expressions",
+        "sets"
+      ]
+    },
+    {
+      "slug": "grade-school",
+      "name": "Grade School",
+      "difficulty": 4,
+      "topics": [
+        "arrays",
+        "maps",
+        "sorting"
+      ]
+    },
+    {
+      "slug": "clock",
+      "name": "Clock",
+      "difficulty": 4,
+      "topics": [
+        "integers",
+        "logic",
+        "strings"
+      ]
+    },
+    {
+      "slug": "split-second-stopwatch",
+      "name": "Split-Second Stopwatch",
+      "difficulty": 4,
+      "topics": []
+    },
+    {
+      "slug": "secret-handshake",
+      "name": "Secret Handshake",
+      "difficulty": 4,
+      "topics": [
+        "algorithms",
+        "arrays",
+        "bitwise_operations",
+        "conditionals",
+        "loops",
+        "games"
+      ]
+    },
+    {
+      "slug": "binary-search",
+      "name": "Binary Search",
+      "difficulty": 5,
+      "topics": [
+        "algorithms",
+        "arrays",
+        "conditionals",
+        "loops"
+      ]
+    },
+    {
+      "slug": "linked-list",
+      "name": "Linked List",
+      "difficulty": 5,
+      "topics": [
+        "algorithms",
+        "arrays",
+        "conditionals",
+        "loops",
+        "data_structures",
+        "lists",
+        "optional_values"
+      ]
+    },
+    {
+      "slug": "prism",
+      "name": "Prism",
+      "difficulty": 5,
+      "topics": []
+    },
+    {
+      "slug": "rational-numbers",
+      "name": "Rational Numbers",
+      "difficulty": 5,
+      "topics": [
+        "algorithms",
+        "floating_point_numbers",
+        "math"
+      ]
+    },
+    {
+      "slug": "atbash-cipher",
+      "name": "Atbash Cipher",
+      "difficulty": 6,
+      "topics": [
+        "algorithms",
+        "arrays",
+        "conditionals",
+        "loops",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "simple-cipher",
+      "name": "Simple Cipher",
+      "difficulty": 7,
+      "topics": [
+        "algorithms",
+        "conditionals",
+        "loops",
+        "randomness",
+        "strings",
+        "text_formatting",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "wordy",
+      "name": "Wordy",
+      "difficulty": 7,
+      "topics": [
+        "conditionals",
+        "loops",
+        "exception_handling",
+        "parsing",
+        "pattern_recognition",
+        "regular_expressions",
+        "strings"
+      ]
+    },
+    {
+      "slug": "list-ops",
+      "name": "List Ops",
+      "difficulty": 8,
+      "topics": [
+        "data_structures",
+        "lists",
+        "recursion"
+      ]
+    },
+    {
+      "slug": "word-count",
+      "name": "Word Count",
+      "difficulty": 1,
+      "topics": [
+        "loops",
+        "lists",
+        "regular_expressions",
+        "strings",
+        "unicode"
+      ]
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 3,
+      "topics": [
+        "algorithms",
+        "loops",
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 3,
+      "topics": [
+        "time"
+      ]
+    }
+  ],
+  "dart": [
+    {
+      "slug": "hello-world",
+      "name": "Hello World",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "optional_values",
+        "strings",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "two-fer",
+      "name": "Two Fer",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "optional_values",
+        "text_formatting"
+      ]
+    },
+    {
+      "slug": "leap",
+      "name": "Leap",
+      "difficulty": 1,
+      "topics": [
+        "booleans",
+        "integers",
+        "logic"
+      ]
+    },
+    {
+      "slug": "scrabble-score",
+      "name": "Scrabble Score",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "equality",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "atbash-cipher",
+      "name": "Atbash Cipher",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "eliuds-eggs",
+      "name": "Eliud's Eggs",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "etl",
+      "name": "ETL",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "armstrong-numbers",
+      "name": "Armstrong Numbers",
+      "difficulty": 2,
+      "topics": [
+        "equality",
+        "integers",
+        "logic",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "slug": "game-of-life",
+      "name": "Conway's Game of Life",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "high-scores",
+      "name": "High Scores",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "house",
+      "name": "House",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "difference-of-squares",
+      "name": "Difference of Squares",
+      "difficulty": 2,
+      "topics": [
+        "integers",
+        "math"
+      ]
+    },
+    {
+      "slug": "nucleotide-count",
+      "name": "Nucleotide Count",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "proverb",
+      "name": "Proverb",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "grains",
+      "name": "Grains",
+      "difficulty": 3,
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "slug": "forth",
+      "name": "Forth",
+      "difficulty": 8,
+      "topics": [
+        "domain_specific_languages",
+        "parsing",
+        "stacks"
+      ]
+    },
+    {
+      "slug": "sublist",
+      "name": "Sublist",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "word-count",
+      "name": "Word Count",
+      "difficulty": 2,
+      "topics": [
+        "lists",
+        "loops",
+        "maps",
+        "regular_expressions"
+      ]
+    },
+    {
+      "slug": "bob",
+      "name": "Bob",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "pattern_recognition",
+        "polymorphism",
+        "regular_expressions",
+        "strings"
+      ]
+    },
+    {
+      "slug": "space-age",
+      "name": "Space Age",
+      "difficulty": 2,
+      "topics": [
+        "floating_point_numbers",
+        "integers",
+        "math",
+        "polymorphism"
+      ]
+    },
+    {
+      "slug": "hamming",
+      "name": "Hamming",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "equality",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "gigasecond",
+      "name": "Gigasecond",
+      "difficulty": 3,
+      "topics": [
+        "time"
+      ]
+    },
+    {
+      "slug": "raindrops",
+      "name": "Raindrops",
+      "difficulty": 2,
+      "topics": [
+        "conditionals",
+        "equality",
+        "strings"
+      ]
+    },
+    {
+      "slug": "square-root",
+      "name": "Square Root",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "strain",
+      "name": "Strain",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "sum-of-multiples",
+      "name": "Sum of Multiples",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "rna-transcription",
+      "name": "RNA Transcription",
+      "difficulty": 3,
+      "topics": [
+        "strings",
+        "transforming"
+      ]
+    },
+    {
+      "slug": "twelve-days",
+      "name": "Twelve Days",
+      "difficulty": 2,
+      "topics": []
+    },
+    {
+      "slug": "anagram",
+      "name": "Anagram",
+      "difficulty": 1,
+      "topics": [
+        "conditionals",
+        "equality",
+        "loops",
+        "strings"
+      ]
+    },
+    {
+      "slug": "pascals-triangle",
+      "name": "Pascal's Triangle",
+      "difficulty": 3,
+      "topics": [
+        "conditionals",
+        "integers",
+        "lists",
+        "loops",
+        "math"
+      ]
+    }
+  ]
+}
